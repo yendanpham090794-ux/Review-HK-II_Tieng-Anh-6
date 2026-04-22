@@ -1,0 +1,1828 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ôn Thi HK2 Tiếng Anh Lớp 6 – Global Success</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f0f4ff;--card:#fff;--pri:#4361ee;--pri2:#2d46c9;
+  --green:#06d6a0;--orange:#ff9f1c;--purple:#7b2d8b;
+  --red:#ef233c;--yellow:#ffd60a;--teal:#0096c7;--navy:#023e8a;
+  --text:#1a1a2e;--muted:#6b7280;--border:#e2e8f0;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+/* HEADER */
+.hdr{background:linear-gradient(135deg,#4361ee,#7b2d8b);color:#fff;padding:12px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:200;box-shadow:0 3px 16px rgba(67,97,238,.35)}
+.hdr-logo{font-size:26px}
+.hdr h1{font-family:'Baloo 2',sans-serif;font-size:17px;font-weight:800;line-height:1.2}
+.hdr p{font-size:11px;opacity:.82}
+.hdr-badge{background:var(--yellow);color:#333;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:800;margin-left:auto;white-space:nowrap}
+/* LAYOUT */
+.layout{display:flex;min-height:calc(100vh - 52px)}
+/* SIDEBAR */
+.sb{width:210px;background:#fff;border-right:2px solid var(--border);padding:10px 6px;flex-shrink:0;position:sticky;top:52px;height:calc(100vh - 52px);overflow-y:auto}
+.sb-sec{font-size:9.5px;font-weight:900;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;padding:10px 10px 3px}
+.sb-btn{display:flex;align-items:center;gap:7px;width:100%;padding:8px 10px;border:none;background:none;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--muted);border-radius:9px;font-family:'Nunito',sans-serif;text-align:left;transition:all .15s}
+.sb-btn:hover{background:#eff3ff;color:var(--text)}
+.sb-btn.active{background:var(--pri);color:#fff}
+.sb-btn .ic{font-size:15px;width:20px;text-align:center}
+/* MAIN */
+.main{flex:1;padding:18px 20px;overflow-y:auto}
+.page{display:none}.page.active{display:block}
+/* CARD */
+.card{background:var(--card);border-radius:var(--r);border:1.5px solid var(--border);padding:18px;margin-bottom:14px;box-shadow:0 2px 10px rgba(67,97,238,.06)}
+.card-hd{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.card-ic{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.ic-b{background:#eff3ff}.ic-g{background:#ecfdf5}.ic-o{background:#fff7ed}.ic-p{background:#f5f3ff}.ic-r{background:#fff1f2}.ic-y{background:#fefce8}.ic-t{background:#e0f7fa}
+.card-ttl{font-family:'Baloo 2',sans-serif;font-size:15px;font-weight:700}
+.card-sub{font-size:11.5px;color:var(--muted);margin-top:1px}
+/* THEORY */
+.theory{background:linear-gradient(135deg,#eff3ff,#f5f3ff);border-radius:11px;padding:13px 15px;margin-bottom:11px;border-left:4px solid var(--pri)}
+.theory h3{font-size:12.5px;font-weight:800;color:var(--pri);margin-bottom:7px}
+.theory p,.theory li{font-size:13px;line-height:1.85;color:#334155}
+.theory ul{padding-left:15px}
+.formula{background:#fff;border-radius:7px;padding:9px 13px;margin:7px 0;font-size:13px;font-family:monospace;border:1.5px solid var(--pri);color:var(--pri2);font-weight:800;line-height:1.7}
+.eg{background:#f0fdf4;border-radius:8px;padding:9px 13px;font-size:13px;margin:7px 0;border-left:3px solid var(--green);line-height:1.85}
+.note{background:#fff7ed;border-radius:8px;padding:9px 13px;font-size:12.5px;margin:7px 0;border-left:3px solid var(--orange);color:#92400e;line-height:1.8}
+/* TABLE */
+.tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.tbl th{background:var(--pri);color:#fff;padding:7px 11px;text-align:left;font-weight:700}
+.tbl th:first-child{border-radius:7px 0 0 0}.tbl th:last-child{border-radius:0 7px 0 0}
+.tbl td{padding:7px 11px;border-bottom:1px solid var(--border)}
+.tbl tr:hover td{background:#f8faff}
+.tbl tr:last-child td{border-bottom:none}
+.tag{padding:1px 7px;border-radius:20px;font-size:10.5px;font-weight:700;display:inline-block}
+.tn{background:#dbeafe;color:#1e40af}.tv{background:#dcfce7;color:#166534}.ta{background:#fef9c3;color:#854d0e}
+/* QUIZ */
+.qbar{height:5px;background:#e2e8f0;border-radius:5px;margin-bottom:12px;overflow:hidden}
+.qbar-f{height:100%;background:linear-gradient(90deg,var(--green),var(--pri));border-radius:5px;transition:width .5s}
+.qnum{font-size:11px;font-weight:800;color:var(--muted);margin-bottom:10px;display:flex;justify-content:space-between}
+.qq{font-size:13.5px;font-weight:700;line-height:1.75;margin-bottom:11px}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opt{padding:9px 13px;border-radius:9px;border:2px solid var(--border);background:#fff;cursor:pointer;font-size:13px;font-weight:600;transition:all .12s;text-align:left;font-family:'Nunito',sans-serif;color:var(--text)}
+.opt:hover:not([disabled]){border-color:var(--pri);background:#eff3ff}
+.opt.ok{border-color:var(--green)!important;background:#ecfdf5!important;color:#065f46!important}
+.opt.ng{border-color:var(--red)!important;background:#fff1f2!important;color:#9f1239!important}
+.qfb{margin-top:9px;padding:9px 13px;border-radius:8px;font-size:12.5px;line-height:1.7;display:none}
+.qfb.show{display:block}
+.qfb.ok{background:#ecfdf5;color:#065f46;border-left:3px solid var(--green)}
+.qfb.ng{background:#fff1f2;color:#9f1239;border-left:3px solid var(--red)}
+.qnav{display:flex;align-items:center;justify-content:space-between;margin-top:11px;flex-wrap:wrap;gap:6px}
+/* BUTTONS */
+.btn{padding:8px 16px;border-radius:9px;border:none;cursor:pointer;font-size:12.5px;font-weight:700;font-family:'Nunito',sans-serif;transition:all .12s;display:inline-flex;align-items:center;gap:5px}
+.bp{background:var(--pri);color:#fff}.bp:hover{background:var(--pri2)}
+.bg{background:var(--green);color:#fff}.bg:hover{opacity:.88}
+.bo{background:#fff;color:var(--pri);border:2px solid var(--pri)}.bo:hover{background:#eff3ff}
+.br{background:var(--red);color:#fff}.br:hover{opacity:.88}
+.bsm{padding:5px 11px;font-size:11.5px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+/* INPUTS */
+.fi{border:2px solid var(--border);border-radius:7px;padding:7px 10px;font-size:13px;font-family:'Nunito',sans-serif;outline:none;transition:border .12s}
+.fi:focus{border-color:var(--pri)}
+.fi.ok{border-color:var(--green);background:#ecfdf5}
+.fi.ng{border-color:var(--red);background:#fff1f2}
+/* TABS */
+.tabs{display:flex;gap:5px;margin-bottom:14px;flex-wrap:wrap}
+.tab{padding:6px 13px;border-radius:20px;border:1.5px solid var(--border);background:#fff;cursor:pointer;font-size:12px;font-weight:700;transition:all .12s;font-family:'Nunito',sans-serif;color:var(--muted)}
+.tab.active{background:var(--pri);color:#fff;border-color:var(--pri)}
+.tab:hover:not(.active){border-color:var(--pri);color:var(--pri)}
+.tp{display:none}.tp.active{display:block}
+/* RESULT */
+.result{background:linear-gradient(135deg,#eff3ff,#ecfdf5);border-radius:12px;padding:20px;text-align:center;margin-top:14px}
+.result-sc{font-family:'Baloo 2',sans-serif;font-size:46px;font-weight:800;color:var(--pri)}
+/* FLASHCARD */
+.fc-wrap{perspective:800px;cursor:pointer;margin-bottom:13px}
+.fc{width:100%;height:145px;position:relative;transform-style:preserve-3d;transition:transform .4s}
+.fc.flip{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;backface-visibility:hidden;padding:13px}
+.fc-front{background:linear-gradient(135deg,#4361ee,#7b2d8b);color:#fff}
+.fc-back{background:linear-gradient(135deg,#06d6a0,#0096c7);color:#fff;transform:rotateY(180deg)}
+.fc-word{font-family:'Baloo 2',sans-serif;font-size:22px;font-weight:800}
+.fc-ph{font-size:12px;opacity:.8;margin-top:3px}
+.fc-tip{font-size:11px;opacity:.6;margin-top:6px}
+.fc-mean{font-size:17px;font-weight:700;text-align:center}
+/* HERO */
+.hero{background:linear-gradient(135deg,#4361ee,#7b2d8b);color:#fff;border-radius:var(--r);padding:20px 18px;margin-bottom:16px;position:relative;overflow:hidden}
+.hero::before{content:'📚';font-size:88px;position:absolute;right:8px;top:50%;transform:translateY(-50%);opacity:.12}
+.hero h2{font-family:'Baloo 2',sans-serif;font-size:19px;font-weight:800}
+.hero p{font-size:12.5px;opacity:.9;margin-top:5px;line-height:1.75}
+.hchips{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+.hchip{background:rgba(255,255,255,.2);padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700}
+/* SH */
+.sh{font-family:'Baloo 2',sans-serif;font-size:14.5px;font-weight:800;color:var(--pri);margin:16px 0 9px;display:flex;align-items:center;gap:8px}
+.sh::after{content:'';flex:1;height:2px;background:linear-gradient(90deg,var(--border),transparent)}
+/* OVERVIEW GRID */
+.ovg{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:11px;margin-bottom:14px}
+.ovc{background:#fff;border-radius:11px;padding:13px;border:1.5px solid var(--border);cursor:pointer;transition:all .15s}
+.ovc:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(67,97,238,.15)}
+/* REWRITE */
+.rw-item{margin-bottom:12px;padding:13px;background:#fafafa;border-radius:10px;border:1.5px solid var(--border)}
+.rw-q{font-size:13px;font-weight:700;margin-bottom:5px;line-height:1.7}
+.rw-c{font-size:11.5px;color:var(--muted);margin-bottom:7px}
+.rw-ta{width:100%;padding:7px 11px;border-radius:7px;border:1.5px solid var(--border);font-family:'Nunito',sans-serif;font-size:12.5px;resize:none;height:44px;outline:none}
+.rw-ta:focus{border-color:var(--pri)}
+.rw-fb{font-size:12.5px;margin-top:5px;padding:7px 11px;border-radius:7px;display:none}
+.rw-fb.show{display:block;background:#ecfdf5;color:#065f46;border-left:3px solid var(--green)}
+/* VOCAB GLOSSARY */
+.vg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.vg-card{background:#fff;border-radius:11px;padding:13px;border:1.5px solid var(--border);transition:all .15s}
+.vg-card:hover{border-color:var(--pri);box-shadow:0 4px 14px rgba(67,97,238,.12)}
+.vg-word{font-family:'Baloo 2',sans-serif;font-size:16px;font-weight:800;color:var(--pri)}
+.vg-ph{font-size:11.5px;color:var(--muted);margin-top:2px}
+.vg-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;align-items:center}
+.vg-mean{font-size:13px;font-weight:700;color:var(--text)}
+.vg-syn{font-size:11px;background:#ecfdf5;color:#065f46;padding:2px 8px;border-radius:20px;font-weight:700}
+.vg-ant{font-size:11px;background:#fff1f2;color:#9f1239;padding:2px 8px;border-radius:20px;font-weight:700}
+.vg-eg{font-size:12px;color:var(--muted);margin-top:5px;font-style:italic;line-height:1.6}
+/* EXAM SELECTOR */
+.exam-sel{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.exam-btn{padding:8px 18px;border-radius:10px;border:2px solid var(--border);background:#fff;cursor:pointer;font-size:13px;font-weight:800;font-family:'Nunito',sans-serif;transition:all .15s;color:var(--muted)}
+.exam-btn.active{background:var(--pri);color:#fff;border-color:var(--pri)}
+.exam-btn:hover:not(.active){border-color:var(--pri);color:var(--pri)}
+/* SHOW ALL TOGGLE */
+.show-all-wrap{margin-bottom:12px;padding:10px 14px;background:#eff3ff;border-radius:10px;display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--pri);font-weight:700}
+/* MOBILE */
+@media(max-width:680px){.sb{display:none}.main{padding:12px}.card{padding:13px}}
+.mobnav{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1.5px solid var(--border);z-index:99}
+.mn-btn{flex:1;min-width:50px;padding:7px 3px;border:none;background:none;cursor:pointer;font-size:9px;font-weight:700;color:var(--muted);font-family:'Nunito',sans-serif;display:flex;flex-direction:column;align-items:center;gap:2px}
+.mn-btn span{font-size:17px}
+.mn-btn.active{color:var(--pri)}
+@media(max-width:680px){.mobnav{display:flex}.main{padding-bottom:65px}}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-logo">🎓</div>
+  <div>
+    <h1>Ôn Thi HK2 Tiếng Anh Lớp 6</h1>
+    <p>Global Success · Lý thuyết · Bài tập · 5 Đề thi thử</p>
+  </div>
+  <div class="hdr-badge">HK2 · 2025–2026</div>
+</div>
+
+<div class="layout">
+<nav class="sb">
+  <div class="sb-sec">Trang chính</div>
+  <button class="sb-btn active" onclick="nav('home')"><span class="ic">🏠</span>Tổng quan</button>
+
+  <div class="sb-sec">📐 Ngữ pháp</div>
+  <button class="sb-btn" onclick="nav('g-present')"><span class="ic">🕐</span>Thì hiện tại</button>
+  <button class="sb-btn" onclick="nav('g-future')"><span class="ic">🚀</span>Thì tương lai</button>
+  <button class="sb-btn" onclick="nav('g-modal')"><span class="ic">💬</span>Modal verbs</button>
+  <button class="sb-btn" onclick="nav('g-pronoun')"><span class="ic">👤</span>Đại từ sở hữu</button>
+  <button class="sb-btn" onclick="nav('g-cond')"><span class="ic">⚡</span>If-clause</button>
+  <button class="sb-btn" onclick="nav('g-conj')"><span class="ic">🔗</span>Liên từ</button>
+
+  <div class="sb-sec">📖 Từ vựng</div>
+  <button class="sb-btn" onclick="nav('v-gloss')"><span class="ic">📋</span>Tổng hợp từ vựng</button>
+  <button class="sb-btn" onclick="nav('v-tv')"><span class="ic">📺</span>Television</button>
+  <button class="sb-btn" onclick="nav('v-places')"><span class="ic">🌍</span>Places</button>
+  <button class="sb-btn" onclick="nav('v-future')"><span class="ic">🤖</span>Future</button>
+  <button class="sb-btn" onclick="nav('v-env')"><span class="ic">♻️</span>Environment</button>
+  <button class="sb-btn" onclick="nav('v-flash')"><span class="ic">🃏</span>Flashcards</button>
+
+  <div class="sb-sec">🔊 Phát âm</div>
+  <button class="sb-btn" onclick="nav('p-theory')"><span class="ic">📖</span>Lý thuyết</button>
+  <button class="sb-btn" onclick="nav('p-practice')"><span class="ic">✏️</span>Bài tập phát âm</button>
+
+  <div class="sb-sec">✏️ Bài tập</div>
+  <button class="sb-btn" onclick="nav('ex-fill')"><span class="ic">📝</span>Điền động từ</button>
+  <button class="sb-btn" onclick="nav('ex-mc')"><span class="ic">☑️</span>Chọn đáp án</button>
+  <button class="sb-btn" onclick="nav('ex-syn')"><span class="ic">🔄</span>Đồng / Trái nghĩa</button>
+  <button class="sb-btn" onclick="nav('ex-rw')"><span class="ic">✍️</span>Viết lại câu</button>
+  <button class="sb-btn" onclick="nav('ex-err')"><span class="ic">🔍</span>Sửa lỗi sai</button>
+
+  <div class="sb-sec">📝 Đề thi thử</div>
+  <button class="sb-btn" onclick="nav('exam')"><span class="ic">🏆</span>5 Đề thi (40 câu)</button>
+</nav>
+
+<main class="main">
+
+<!-- ===== HOME ===== -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <h2>Chào mừng em đến với khóa ôn thi! 🌟</h2>
+    <p>Học lý thuyết → Luyện bài tập → Thi thử 5 đề để tự tin đạt điểm cao!</p>
+    <div class="hchips">
+      <span class="hchip">📐 6 chủ điểm ngữ pháp</span><span class="hchip">📖 70+ từ vựng</span>
+      <span class="hchip">🔊 Phát âm & trọng âm</span><span class="hchip">✏️ 100+ bài tập</span>
+      <span class="hchip">📝 5 đề thi × 40 câu</span>
+    </div>
+  </div>
+  <div class="sh">📋 Cấu trúc đề thi HK2</div>
+  <div class="ovg">
+    <div class="ovc" onclick="nav('p-practice')" style="border-left:4px solid var(--teal)"><div style="font-size:22px">🔊</div><div style="font-weight:800;font-size:13px;margin-top:5px">Phát âm & Trọng âm</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Câu 1–4 · 4 câu</div></div>
+    <div class="ovc" onclick="nav('ex-mc')" style="border-left:4px solid var(--pri)"><div style="font-size:22px">📐</div><div style="font-weight:800;font-size:13px;margin-top:5px">Ngữ pháp & Từ vựng</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Câu 5–12 · 8 câu</div></div>
+    <div class="ovc" onclick="nav('ex-mc')" style="border-left:4px solid var(--orange)"><div style="font-size:22px">📝</div><div style="font-weight:800;font-size:13px;margin-top:5px">Đọc điền từ</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Câu 13–20 · 8 câu</div></div>
+    <div class="ovc" onclick="nav('ex-syn')" style="border-left:4px solid var(--green)"><div style="font-size:22px">🔄</div><div style="font-weight:800;font-size:13px;margin-top:5px">Đồng nghĩa / Viết lại</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Câu 25–28 · 4 câu</div></div>
+    <div class="ovc" onclick="nav('exam')" style="border-left:4px solid var(--purple)"><div style="font-size:22px">📖</div><div style="font-weight:800;font-size:13px;margin-top:5px">Đọc hiểu</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Câu 29–40 · 12 câu</div></div>
+  </div>
+  <div class="sh">🗺️ 4 Unit học kỳ 2</div>
+  <div class="ovg">
+    <div class="ovc" onclick="nav('v-tv')" style="border-left:4px solid var(--pri)"><div style="font-size:22px">📺</div><div style="font-weight:800;margin-top:5px">Unit 7 – Television</div><div style="font-size:11px;color:var(--muted);margin-top:3px">TV shows · Tenses · Modal</div></div>
+    <div class="ovc" onclick="nav('v-places')" style="border-left:4px solid var(--red)"><div style="font-size:22px">🌍</div><div style="font-weight:800;margin-top:5px">Unit 8–9 – Places</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Landmarks · Pronouns</div></div>
+    <div class="ovc" onclick="nav('v-future')" style="border-left:4px solid var(--green)"><div style="font-size:22px">🤖</div><div style="font-weight:800;margin-top:5px">Unit 10 – Future</div><div style="font-size:11px;color:var(--muted);margin-top:3px">will / might / going to</div></div>
+    <div class="ovc" onclick="nav('v-env')" style="border-left:4px solid var(--orange)"><div style="font-size:22px">♻️</div><div style="font-weight:800;margin-top:5px">Unit 11 – Environment</div><div style="font-size:11px;color:var(--muted);margin-top:3px">3R · Pollution · If-clause</div></div>
+  </div>
+</div>
+
+<!-- ===== GRAMMAR PAGES ===== -->
+<div id="page-g-present" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-b">🕐</div><div><div class="card-ttl">Thì Hiện tại Đơn & Tiếp diễn</div><div class="card-sub">Phân biệt và sử dụng đúng</div></div></div>
+    <div class="theory"><h3>📌 Hiện tại Đơn (Present Simple)</h3>
+      <div class="formula">(+) S + V(s/es) &nbsp;|&nbsp; (-) S + don't/doesn't + V &nbsp;|&nbsp; (?) Do/Does + S + V?</div>
+      <p><b>Quy tắc +s/es:</b> thêm -s thường; sau s/x/ch/sh/o → -es; phụ âm+y → -ies</p>
+      <div class="eg">✅ He usually <b>watches</b> TV every evening.<br>Does she <b>listen</b>? → Yes, she does.</div>
+      <div class="note">⏰ always, usually, often, sometimes, never, every day/week</div>
+    </div>
+    <div class="theory" style="background:linear-gradient(135deg,#ecfdf5,#eff3ff);border-left-color:var(--green)">
+      <h3 style="color:#065f46">📌 Hiện tại Tiếp diễn (Present Continuous)</h3>
+      <div class="formula" style="border-color:var(--green);color:#065f46">(+) S + am/is/are + V-ing &nbsp;|&nbsp; (-) S + am/is/are + not + V-ing</div>
+      <div class="eg">✅ Be careful! The teacher <b>is looking</b> at you.<br>Someone <b>is knocking</b> at the door now.</div>
+      <div class="note">⏰ now, right now, at the moment, Look!, Listen!</div>
+    </div>
+    <div class="note">⚠️ He usually <b>watches</b> TV. (thói quen) ≠ He <b>is watching</b> TV now. (đang xem)</div>
+  </div>
+  <div class="card" id="qz-present"></div>
+</div>
+
+<div id="page-g-future" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-o">🚀</div><div><div class="card-ttl">Thì Tương lai: will / be going to / might</div><div class="card-sub">Dự đoán · Kế hoạch · Khả năng</div></div></div>
+    <div class="theory"><h3>📌 WILL – Dự đoán, quyết định tức thì</h3>
+      <div class="formula">(+) S + will + V &nbsp;|&nbsp; (-) S + won't + V &nbsp;|&nbsp; (?) Will + S + V?</div>
+      <div class="eg">✅ Robots <b>will do</b> all our housework in the future.<br>I'm sure you <b>won't</b> like that film.</div>
+    </div>
+    <div class="theory" style="background:linear-gradient(135deg,#ecfdf5,#eff3ff);border-left-color:var(--green)">
+      <h3 style="color:#065f46">📌 BE GOING TO – Kế hoạch có sẵn, bằng chứng rõ</h3>
+      <div class="formula" style="border-color:var(--green);color:#065f46">S + am/is/are + going to + V</div>
+      <div class="eg">✅ She <b>is going to invite</b> friends next week. (kế hoạch)<br>Look! It <b>is going to rain</b>. (thấy mây đen)</div>
+    </div>
+    <div class="theory" style="background:linear-gradient(135deg,#fff7ed,#fef9c3);border-left-color:var(--orange)">
+      <h3 style="color:#9a3412">📌 MIGHT – Có thể (~50%, không chắc)</h3>
+      <div class="formula" style="border-color:var(--orange);color:#9a3412">S + might (not) + V</div>
+      <div class="eg">✅ I'm not sure. I <b>might go</b> to Da Lat.<br>John isn't in class. I think he <b>might be</b> sick.</div>
+    </div>
+  </div>
+  <div class="card" id="qz-future"></div>
+</div>
+
+<div id="page-g-modal" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-p">💬</div><div><div class="card-ttl">Modal Verbs</div><div class="card-sub">must · should · can · might · shall · ought to</div></div></div>
+    <div class="theory"><h3>📌 Bảng tổng hợp</h3>
+      <table class="tbl" style="margin-top:7px">
+        <tr><th>Modal</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+        <tr><td><b>must</b></td><td>bắt buộc</td><td>You <b>must</b> wear uniform.</td></tr>
+        <tr><td><b>mustn't</b></td><td>cấm</td><td>You <b>mustn't</b> run in the hall.</td></tr>
+        <tr><td><b>should</b></td><td>nên</td><td>You <b>should</b> wash your hands.</td></tr>
+        <tr><td><b>can</b></td><td>có thể (khả năng)</td><td>Our dog <b>can</b> sing!</td></tr>
+        <tr><td><b>might</b></td><td>có lẽ</td><td>It <b>might</b> rain later.</td></tr>
+        <tr><td><b>shall</b></td><td>đề nghị</td><td><b>Shall</b> we go to the beach?</td></tr>
+        <tr><td><b>ought to</b></td><td>nên (= should)</td><td>You <b>ought to</b> obey parents.</td></tr>
+      </table>
+      <div class="note" style="margin-top:9px">⚠️ Sau modal → <b>V nguyên thể</b> (không -s/-es, không "to")<br>✅ She <b>must go</b>. &nbsp; ❌ She must <del>goes / to go</del>.</div>
+    </div>
+  </div>
+  <div class="card" id="qz-modal"></div>
+</div>
+
+<div id="page-g-pronoun" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-r">👤</div><div><div class="card-ttl">Đại từ & Tính từ Sở hữu</div><div class="card-sub">Possessive Adjectives & Pronouns</div></div></div>
+    <div class="theory"><h3>📌 Bảng so sánh</h3>
+      <table class="tbl" style="margin-top:7px">
+        <tr><th>Đại từ</th><th style="color:#bfdbfe">Tính từ SH</th><th style="color:#bbf7d0">Đại từ SH</th><th>Ví dụ ĐT SH</th></tr>
+        <tr><td>I</td><td><b>my</b></td><td><b>mine</b></td><td>This is <b>mine</b>.</td></tr>
+        <tr><td>you</td><td><b>your</b></td><td><b>yours</b></td><td>Is this <b>yours</b>?</td></tr>
+        <tr><td>he</td><td><b>his</b></td><td><b>his</b></td><td>That's <b>his</b>.</td></tr>
+        <tr><td>she</td><td><b>her</b></td><td><b>hers</b></td><td>It's <b>hers</b>.</td></tr>
+        <tr><td>it</td><td><b>its</b></td><td><b>its</b></td><td>wags <b>its</b> tail</td></tr>
+        <tr><td>we</td><td><b>our</b></td><td><b>ours</b></td><td>This is <b>ours</b>.</td></tr>
+        <tr><td>they</td><td><b>their</b></td><td><b>theirs</b></td><td>Those are <b>theirs</b>.</td></tr>
+      </table>
+      <div class="note" style="margin-top:9px"><b>Tính từ SH</b> → đứng TRƯỚC danh từ: <i>my pen</i><br><b>Đại từ SH</b> → đứng MỘT MÌNH thay danh từ: <i>This is mine.</i><br>⚠️ <b>its</b> ≠ <b>it's</b>: its = của nó | it's = it is</div>
+    </div>
+  </div>
+  <div class="card" id="qz-pronoun"></div>
+</div>
+
+<div id="page-g-cond" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-y">⚡</div><div><div class="card-ttl">Câu điều kiện loại 1 – First Conditional</div><div class="card-sub">Điều kiện có thể xảy ra</div></div></div>
+    <div class="theory"><h3>📌 Cấu trúc</h3>
+      <div class="formula">If + S + V(HTĐ), S + will/won't + V</div>
+      <div class="eg">✅ If it <b>rains</b>, I <b>will stay</b> at home.<br>✅ If we <b>recycle</b> paper, we <b>will save</b> trees.</div>
+      <div class="note">⚠️ Mệnh đề IF → Hiện tại đơn (KHÔNG will)<br>Mệnh đề chính → will/won't + V</div>
+    </div>
+    <div class="theory" style="background:linear-gradient(135deg,#ecfdf5,#eff3ff);border-left-color:var(--green)">
+      <h3 style="color:#065f46">📌 UNLESS = If ... not</h3>
+      <div class="formula" style="border-color:var(--green);color:#065f46">Unless + S + V, S + will + V</div>
+      <div class="eg">✅ <b>Unless</b> you run, you won't catch the bus.<br>= If you <b>don't run</b>, you won't catch the bus.</div>
+    </div>
+  </div>
+  <div class="card" id="qz-cond"></div>
+</div>
+
+<div id="page-g-conj" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-b">🔗</div><div><div class="card-ttl">Liên từ – Conjunctions</div><div class="card-sub">and · but · so · because · although · or</div></div></div>
+    <div class="theory"><h3>📌 Bảng liên từ</h3>
+      <table class="tbl" style="margin-top:7px">
+        <tr><th>Liên từ</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+        <tr><td><b>and</b></td><td>và (bổ sung)</td><td>polite <b>and</b> friendly</td></tr>
+        <tr><td><b>but</b></td><td>nhưng (tương phản)</td><td>I want it <b>but</b> have no money.</td></tr>
+        <tr><td><b>so</b></td><td>vì vậy (kết quả)</td><td>I have a test, <b>so</b> I'll study.</td></tr>
+        <tr><td><b>because</b></td><td>vì (nguyên nhân)</td><td>I love it <b>because</b> it's funny.</td></tr>
+        <tr><td><b>although</b></td><td>mặc dù</td><td><b>Although</b> tired, she went out.</td></tr>
+        <tr><td><b>or</b></td><td>hoặc / nếu không thì</td><td>Study hard, <b>or</b> you'll fail.</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="card" id="qz-conj"></div>
+</div>
+
+<!-- ===== VOCAB: GLOSSARY ===== -->
+<div id="page-v-gloss" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-y">📋</div><div><div class="card-ttl">Tổng hợp từ vựng – Đồng nghĩa & Trái nghĩa</div><div class="card-sub">Tra cứu nhanh: nghĩa · synonym · antonym · ví dụ</div></div></div>
+    <div class="tabs" style="margin-bottom:12px">
+      <button class="tab active" onclick="gtab('all',this)">Tất cả</button>
+      <button class="tab" onclick="gtab('tv',this)">📺 TV</button>
+      <button class="tab" onclick="gtab('places',this)">🌍 Places</button>
+      <button class="tab" onclick="gtab('future',this)">🤖 Future</button>
+      <button class="tab" onclick="gtab('env',this)">♻️ Environment</button>
+    </div>
+    <div id="gloss-grid" class="vg-grid"></div>
+  </div>
+</div>
+
+<!-- ===== VOCAB: TABLES ===== -->
+<div id="page-v-tv" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-b">📺</div><div><div class="card-ttl">Unit 7 – Television</div></div></div>
+    <table class="tbl"><tr><th>Từ</th><th>Loại</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+    <tr><td><b>documentary</b></td><td><span class="tag tn">n</span></td><td>phim tài liệu</td><td>a documentary on global warming</td></tr>
+    <tr><td><b>cartoon</b></td><td><span class="tag tn">n</span></td><td>phim hoạt hình</td><td>Cartoons are for children.</td></tr>
+    <tr><td><b>comedy</b></td><td><span class="tag tn">n</span></td><td>phim/show hài</td><td>a funny comedy show</td></tr>
+    <tr><td><b>channel</b></td><td><span class="tag tn">n</span></td><td>kênh truyền hình</td><td>Disney Channel</td></tr>
+    <tr><td><b>viewer</b></td><td><span class="tag tn">n</span></td><td>khán giả TV</td><td>TV viewers can join game shows.</td></tr>
+    <tr><td><b>newsreader</b></td><td><span class="tag tn">n</span></td><td>người đọc tin tức</td><td>a newsreader on VTV1</td></tr>
+    <tr><td><b>weatherman</b></td><td><span class="tag tn">n</span></td><td>người dự báo thời tiết</td><td>a weatherman on TV</td></tr>
+    <tr><td><b>entertaining</b></td><td><span class="tag ta">adj</span></td><td>hấp dẫn, vui</td><td>an entertaining show</td></tr>
+    <tr><td><b>educational</b></td><td><span class="tag ta">adj</span></td><td>giáo dục</td><td>educational programs</td></tr>
+    <tr><td><b>discover</b></td><td><span class="tag tv">v</span></td><td>khám phá</td><td>discover new things</td></tr>
+    <tr><td><b>appeal to</b></td><td>phrase</td><td>thu hút, hấp dẫn</td><td>TV appeals to the eye.</td></tr>
+    <tr><td><b>restrict</b></td><td><span class="tag tv">v</span></td><td>hạn chế</td><td>Parents restrict TV time.</td></tr>
+    </table>
+  </div>
+</div>
+
+<div id="page-v-places" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-g">🌍</div><div><div class="card-ttl">Unit 8–9 – Places around the World</div></div></div>
+    <table class="tbl"><tr><th>Từ</th><th>Loại</th><th>Nghĩa</th><th>Ví dụ / Ghi chú</th></tr>
+    <tr><td><b>landmark</b></td><td><span class="tag tn">n</span></td><td>địa danh nổi tiếng</td><td>The Eiffel Tower is a famous landmark.</td></tr>
+    <tr><td><b>continent</b></td><td><span class="tag tn">n</span></td><td>châu lục</td><td>7 continents in the world</td></tr>
+    <tr><td><b>symbol</b></td><td><span class="tag tn">n</span></td><td>biểu tượng</td><td>Big Ben is a symbol of England.</td></tr>
+    <tr><td><b>heritage</b></td><td><span class="tag tn">n</span></td><td>di sản</td><td>UNESCO World Heritage</td></tr>
+    <tr><td><b>journey</b></td><td><span class="tag tn">n</span></td><td>hành trình</td><td>a long train journey</td></tr>
+    <tr><td><b>postcard</b></td><td><span class="tag tn">n</span></td><td>bưu thiếp</td><td>send postcards to family</td></tr>
+    <tr><td><b>capital</b></td><td><span class="tag tn">n</span></td><td>thủ đô</td><td>Hanoi is the capital of Vietnam.</td></tr>
+    <tr><td><b>Merlion</b></td><td><span class="tag tn">n</span></td><td>sư tử biển (Singapore)</td><td>head of lion, body of fish</td></tr>
+    <tr><td><b>popular</b></td><td><span class="tag ta">adj</span></td><td>phổ biến</td><td>the most popular tourist spot</td></tr>
+    <tr><td><b>peaceful</b></td><td><span class="tag ta">adj</span></td><td>yên bình</td><td>a peaceful city</td></tr>
+    <tr><td><b>lovely</b></td><td><span class="tag ta">adj</span></td><td>tuyệt vời</td><td>a lovely day</td></tr>
+    <tr><td><b>historic</b></td><td><span class="tag ta">adj</span></td><td>có lịch sử</td><td>a historic city</td></tr>
+    </table>
+    <div class="note" style="margin-top:10px">⚠️ famous <b>for</b> · built <b>in</b> (thế kỷ) · born <b>on</b> (ngày) · built <b>by</b> (người) · living <b>on</b> Mars</div>
+  </div>
+</div>
+
+<div id="page-v-future" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-p">🤖</div><div><div class="card-ttl">Unit 10 – Future World</div></div></div>
+    <table class="tbl"><tr><th>Từ</th><th>Loại</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+    <tr><td><b>robot</b></td><td><span class="tag tn">n</span></td><td>người máy</td><td>Robots will do chores.</td></tr>
+    <tr><td><b>appliance</b></td><td><span class="tag tn">n</span></td><td>thiết bị gia dụng</td><td>smart home appliances</td></tr>
+    <tr><td><b>skyscraper</b></td><td><span class="tag tn">n</span></td><td>nhà chọc trời</td><td>tall skyscrapers in the city</td></tr>
+    <tr><td><b>houseboat</b></td><td><span class="tag tn">n</span></td><td>nhà thuyền</td><td>living on a houseboat</td></tr>
+    <tr><td><b>solar energy</b></td><td><span class="tag tn">n</span></td><td>năng lượng mặt trời</td><td>use solar energy</td></tr>
+    <tr><td><b>UFO</b></td><td><span class="tag tn">n</span></td><td>vật thể bay không xác định</td><td>Unidentified Flying Object</td></tr>
+    <tr><td><b>castle</b></td><td><span class="tag tn">n</span></td><td>lâu đài</td><td>built for rich people</td></tr>
+    <tr><td><b>wireless</b></td><td><span class="tag ta">adj</span></td><td>không dây</td><td>wireless TV</td></tr>
+    <tr><td><b>automatic</b></td><td><span class="tag ta">adj</span></td><td>tự động</td><td>automatic dishwasher</td></tr>
+    <tr><td><b>hi-tech</b></td><td><span class="tag ta">adj</span></td><td>công nghệ cao</td><td>hi-tech robot</td></tr>
+    <tr><td><b>replace</b></td><td><span class="tag tv">v</span></td><td>thay thế</td><td>Robots will replace workers.</td></tr>
+    <tr><td><b>look after</b></td><td>phrase</td><td>chăm sóc</td><td>robots to look after children</td></tr>
+    </table>
+  </div>
+</div>
+
+<div id="page-v-env" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-g">♻️</div><div><div class="card-ttl">Unit 11 – Our Greener World</div></div></div>
+    <table class="tbl"><tr><th>Từ</th><th>Loại</th><th>Nghĩa</th><th>Ví dụ</th></tr>
+    <tr><td><b>reduce</b></td><td><span class="tag tv">v</span></td><td>giảm thiểu</td><td>reduce plastic use</td></tr>
+    <tr><td><b>reuse</b></td><td><span class="tag tv">v</span></td><td>tái sử dụng</td><td>reuse shopping bags</td></tr>
+    <tr><td><b>recycle</b></td><td><span class="tag tv">v</span></td><td>tái chế</td><td>recycle cans and bottles</td></tr>
+    <tr><td><b>pollution</b></td><td><span class="tag tn">n</span></td><td>ô nhiễm</td><td>air/water/noise/soil pollution</td></tr>
+    <tr><td><b>rubbish</b></td><td><span class="tag tn">n</span></td><td>rác thải</td><td>Don't throw rubbish in the river.</td></tr>
+    <tr><td><b>electricity</b></td><td><span class="tag tn">n</span></td><td>điện</td><td>save electricity</td></tr>
+    <tr><td><b>charity</b></td><td><span class="tag tn">n</span></td><td>từ thiện</td><td>donate to charity</td></tr>
+    <tr><td><b>swap</b></td><td><span class="tag tv">v</span></td><td>trao đổi</td><td>swap old objects for candies</td></tr>
+    <tr><td><b>polluted</b></td><td><span class="tag ta">adj</span></td><td>bị ô nhiễm</td><td>polluted water kills fish</td></tr>
+    <tr><td><b>reusable</b></td><td><span class="tag ta">adj</span></td><td>có thể dùng lại</td><td>reusable bags</td></tr>
+    <tr><td><b>recyclable</b></td><td><span class="tag ta">adj</span></td><td>có thể tái chế</td><td>recyclable materials</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- FLASHCARDS -->
+<div id="page-v-flash" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-y">🃏</div><div><div class="card-ttl">Flashcards – Ôn từ vựng</div><div class="card-sub">Nhấn thẻ để lật xem nghĩa</div></div></div>
+    <div style="display:flex;gap:8px;align-items:center;margin-bottom:11px;flex-wrap:wrap">
+      <select id="fc-unit" onchange="fcLoad()" style="padding:6px 11px;border-radius:7px;border:1.5px solid var(--border);font-family:'Nunito',sans-serif;font-size:13px">
+        <option value="tv">📺 Television</option><option value="places">🌍 Places</option>
+        <option value="future">🤖 Future</option><option value="env">♻️ Environment</option>
+      </select>
+      <span id="fc-cnt" style="font-size:12.5px;color:var(--muted)">1/10</span>
+    </div>
+    <div class="fc-wrap" onclick="fcFlip()">
+      <div class="fc" id="fc">
+        <div class="fc-face fc-front"><div class="fc-word" id="fc-word">documentary</div><div class="fc-ph" id="fc-ph">/ˌdɒk.jəˈmen.tər.i/</div><div class="fc-tip">👆 Nhấn để xem nghĩa</div></div>
+        <div class="fc-face fc-back"><div class="fc-mean" id="fc-mean">phim tài liệu</div><div style="font-size:12px;opacity:.8;margin-top:7px" id="fc-ex">a documentary on global warming</div></div>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between"><button class="btn bo" onclick="fcPrev()">← Trước</button><button class="btn bp" onclick="fcNext()">Tiếp →</button></div>
+  </div>
+</div>
+
+<!-- PHONICS THEORY -->
+<div id="page-p-theory" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-t">🔊</div><div><div class="card-ttl">Phát âm – Lý thuyết</div></div></div>
+    <div class="tabs">
+      <button class="tab active" onclick="ptab('vowels',this)">Nguyên âm</button>
+      <button class="tab" onclick="ptab('cons',this)">Phụ âm & -ed</button>
+      <button class="tab" onclick="ptab('stress',this)">Trọng âm</button>
+    </div>
+    <div id="pt-vowels" class="tp active">
+      <div class="theory"><h3>📌 /əʊ/ vs /aʊ/</h3>
+        <table class="tbl"><tr><th>Âm</th><th>Ví dụ</th></tr>
+        <tr><td><b>/əʊ/</b> ("ô")</td><td>sn<u>ow</u>, sh<u>ow</u>, kn<u>ow</u>, thr<u>ow</u>, y<u>ellow</u>, f<u>o</u>ll<u>ow</u></td></tr>
+        <tr><td><b>/aʊ/</b> ("ao")</td><td>c<u>ow</u>, t<u>ow</u>er, cr<u>ow</u>d, h<u>ow</u>, ar<u>ou</u>nd, sh<u>ow</u>er</td></tr></table>
+        <div class="note">⚠️ "ow" có 2 cách đọc: snow/know → /əʊ/ | cow/crowd → /aʊ/</div>
+      </div>
+      <div class="theory"><h3>📌 /θ/ vs /ð/ – chữ "th"</h3>
+        <table class="tbl"><tr><th>Âm</th><th>Ví dụ</th></tr>
+        <tr><td><b>/θ/</b> (vô thanh)</td><td><u>th</u>ink, <u>th</u>ank, six<u>th</u>, <u>th</u>ousand</td></tr>
+        <tr><td><b>/ð/</b> (hữu thanh)</td><td><u>th</u>ough, wea<u>th</u>er, toge<u>th</u>er, <u>th</u>e</td></tr></table>
+      </div>
+    </div>
+    <div id="pt-cons" class="tp">
+      <div class="theory"><h3>📌 Đuôi -ED</h3>
+        <table class="tbl"><tr><th>Phát âm</th><th>Điều kiện</th><th>Ví dụ</th></tr>
+        <tr><td><b>/t/</b></td><td>Sau âm vô thanh /k,p,f,s,ʃ,tʃ/</td><td>watch<b>ed</b>, walk<b>ed</b></td></tr>
+        <tr><td><b>/d/</b></td><td>Sau nguyên âm & âm hữu thanh</td><td>design<b>ed</b>, receiv<b>ed</b>, cycl<b>ed</b></td></tr>
+        <tr><td><b>/ɪd/</b></td><td>Sau âm /t/ và /d/</td><td>reward<b>ed</b>, visit<b>ed</b></td></tr></table>
+        <div class="note">⚠️ Hay ra đề: designed/received/cycled = /d/ | rewarded = /ɪd/ → rewarded là ODD</div>
+      </div>
+    </div>
+    <div id="pt-stress" class="tp">
+      <div class="theory"><h3>📌 Quy tắc trọng âm</h3>
+        <ul>
+          <li>Từ 2 âm tiết danh từ/tính từ → nhấn âm <b>1</b>: FUN-ny, LIT-tle, CHAN-nel</li>
+          <li>Từ 2 âm tiết động từ → nhấn âm <b>2</b>: re-PORT, un-DO</li>
+          <li>Đuôi -tion/-sion → nhấn âm TRƯỚC đuôi: popu-LA-tion</li>
+          <li>Đuôi -ese/-eer → nhấn ĐU-ÔI: Viet-na-MESE</li>
+        </ul>
+        <div class="note">⚠️ Bẫy: <b>cartoon</b> nhấn âm 2 (car-TOON) — khác funny/little/channel (âm 1)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PHONICS PRACTICE -->
+<div id="page-p-practice" class="page">
+  <div class="card" id="qz-ph1"></div>
+  <div class="card" id="qz-ph2"></div>
+</div>
+
+<!-- EXERCISES -->
+<div id="page-ex-fill" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-g">📝</div><div><div class="card-ttl">Điền động từ đúng dạng</div><div class="card-sub">20 câu · Tất cả hiện ra để luyện</div></div></div>
+    <div id="fill-list"></div>
+    <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+      <button class="btn bg" onclick="checkFill()">✅ Kiểm tra tất cả</button>
+      <button class="btn bo" onclick="buildFill()">🔄 Làm lại</button>
+    </div>
+  </div>
+</div>
+
+<div id="page-ex-mc" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-b">☑️</div><div><div class="card-ttl">Chọn đáp án đúng – Multiple Choice</div><div class="card-sub">16 câu · Tất cả hiện ra để luyện</div></div></div>
+    <div id="mc-list"></div>
+  </div>
+</div>
+
+<div id="page-ex-syn" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-g">🔄</div><div><div class="card-ttl">Đồng nghĩa · Trái nghĩa · Câu tương đương</div><div class="card-sub">Tất cả bài tập hiện ra – luyện từng câu một</div></div></div>
+    <div class="tabs">
+      <button class="tab active" onclick="stab('syn',this)">🔄 Đồng nghĩa (8)</button>
+      <button class="tab" onclick="stab('ant',this)">↔️ Trái nghĩa (8)</button>
+      <button class="tab" onclick="stab('sent',this)">✍️ Câu tương đương (6)</button>
+    </div>
+    <div id="syn-tp" class="tp active"><div id="syn-list"></div></div>
+    <div id="ant-tp" class="tp"><div id="ant-list"></div></div>
+    <div id="sent-tp" class="tp"><div id="sent-list"></div></div>
+  </div>
+</div>
+
+<div id="page-ex-rw" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-p">✍️</div><div><div class="card-ttl">Viết lại câu – 20 câu</div><div class="card-sub">Tất cả hiện ra · Nhấn "Đáp án" để kiểm tra từng câu</div></div></div>
+    <div id="rw-list"></div>
+    <div style="margin-top:12px;display:flex;gap:8px">
+      <button class="btn bg" onclick="showAllRw()">👁 Xem tất cả đáp án</button>
+      <button class="btn bo" onclick="buildRw()">🔄 Làm lại</button>
+    </div>
+  </div>
+</div>
+
+<div id="page-ex-err" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-r">🔍</div><div><div class="card-ttl">Tìm và sửa lỗi sai – 15 câu</div><div class="card-sub">Tất cả hiện ra để luyện tập</div></div></div>
+    <div id="err-list"></div>
+  </div>
+</div>
+
+<!-- EXAM - 5 ĐỀ -->
+<div id="page-exam" class="page">
+  <div class="card">
+    <div class="card-hd"><div class="card-ic ic-r">📝</div><div><div class="card-ttl">5 Đề thi thử – mỗi đề 40 câu</div><div class="card-sub">Đầy đủ dạng bài · Giải thích từng câu</div></div></div>
+    <div class="exam-sel" id="exam-sel">
+      <button class="exam-btn active" onclick="selExam(0,this)">Đề 1</button>
+      <button class="exam-btn" onclick="selExam(1,this)">Đề 2</button>
+      <button class="exam-btn" onclick="selExam(2,this)">Đề 3</button>
+      <button class="exam-btn" onclick="selExam(3,this)">Đề 4</button>
+      <button class="exam-btn" onclick="selExam(4,this)">Đề 5</button>
+    </div>
+    <!-- Student name -->
+    <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px;flex-wrap:wrap;background:#f0fdf4;padding:10px 14px;border-radius:10px;border:1.5px solid #86efac">
+      <span style="font-size:13px;font-weight:800;color:#065f46">👤 Học sinh:</span>
+      <input id="student-name" type="text" placeholder="Nhập họ và tên..." 
+        style="flex:1;min-width:160px;padding:7px 12px;border-radius:8px;border:1.5px solid #86efac;font-family:Nunito,sans-serif;font-size:13px;outline:none">
+      <span style="font-size:13px;font-weight:800;color:#065f46">Lớp:</span>
+      <input id="student-class" type="text" placeholder="6A..." 
+        style="width:80px;padding:7px 12px;border-radius:8px;border:1.5px solid #86efac;font-family:Nunito,sans-serif;font-size:13px;outline:none">
+    </div>
+    <div id="exam-info" style="margin-bottom:12px;font-size:12.5px;color:var(--muted);padding:8px 12px;background:#f8faff;border-radius:8px"></div>
+    <div id="exam-body"></div>
+    <div id="exam-result"></div>
+  </div>
+</div>
+
+</main>
+</div>
+
+<div class="mobnav">
+  <button class="mn-btn active" onclick="nav('home')"><span>🏠</span>Home</button>
+  <button class="mn-btn" onclick="nav('g-present')"><span>📐</span>Ngữ pháp</button>
+  <button class="mn-btn" onclick="nav('v-gloss')"><span>📖</span>Từ vựng</button>
+  <button class="mn-btn" onclick="nav('ex-fill')"><span>✏️</span>Bài tập</button>
+  <button class="mn-btn" onclick="nav('exam')"><span>📝</span>Đề thi</button>
+</div>
+
+<script>
+// ── NAV ──
+function nav(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.sb-btn,.mn-btn').forEach(b=>b.classList.remove('active'));
+  var p=document.getElementById('page-'+id); if(p) p.classList.add('active');
+  document.querySelectorAll('.sb-btn').forEach(b=>{if(b.getAttribute('onclick')&&b.getAttribute('onclick').includes("'"+id+"'"))b.classList.add('active');});
+  window.scrollTo(0,0);
+}
+function ptab(id,btn){
+  document.querySelectorAll('#page-p-theory .tp').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('#page-p-theory .tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById('pt-'+id).classList.add('active'); btn.classList.add('active');
+}
+function stab(id,btn){
+  document.querySelectorAll('#page-ex-syn .tp').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('#page-ex-syn .tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id+'-tp').classList.add('active'); btn.classList.add('active');
+}
+function gtab(unit,btn){
+  document.querySelectorAll('#page-v-gloss .tab').forEach(b=>b.classList.remove('active')); btn.classList.add('active');
+  buildGloss(unit);
+}
+
+// ── QUIZ ENGINE (show-all mode for practice pages) ──
+function buildMCList(containerId, qs){
+  var el=document.getElementById(containerId); if(!el) return;
+  var html='';
+  qs.forEach(function(q,i){
+    html+='<div style="margin-bottom:14px;padding:12px;background:#f8faff;border-radius:10px;border:1.5px solid var(--border)">' +
+    '<div class="qq" style="margin-bottom:10px">'+(i+1)+'. '+q.q+'</div>'+
+    '<div class="opts">'+q.opts.map((o,j)=>'<button class="opt" id="'+containerId+'-'+i+'-'+j+'" onclick="pickMC(\''+containerId+'\','+i+','+j+','+JSON.stringify(q.opts).replace(/'/g,"\\'")+','+q.ans+',\''+escQ(q.ex||'')+'\')">'+String.fromCharCode(65+j)+'. '+o+'</button>').join('')+'</div>'+
+    '<div class="qfb" id="'+containerId+'-fb-'+i+'"></div></div>';
+  });
+  el.innerHTML=html;
+}
+function escQ(s){return s.replace(/'/g,"&#39;").replace(/"/g,'&quot;').replace(/\\/g,'');}
+function pickMC(cid,qi,ch,opts,ans,expl){
+  for(var j=0;j<opts.length;j++){
+    var b=document.getElementById(cid+'-'+qi+'-'+j); if(!b) continue;
+    b.disabled=true;
+    if(j===ans) b.classList.add('ok');
+    else if(j===ch&&ch!==ans) b.classList.add('ng');
+  }
+  var fb=document.getElementById(cid+'-fb-'+qi);
+  var ok=(ch===ans);
+  fb.innerHTML=(ok?'✅ Đúng! ':'❌ Sai. Đáp án: '+String.fromCharCode(65+ans)+'. ')+decodeURIComponent(expl||'');
+  fb.className='qfb show '+(ok?'ok':'ng');
+}
+
+// ── SEQUENTIAL QUIZ (for grammar pages) ──
+var QS={};
+function buildQuiz(cid,qs,title,sub){QS[cid]={qs:qs,cur:0,score:0,done:false};renderQ(cid,title,sub);}
+function renderQ(cid,title,sub){
+  var s=QS[cid],q=s.qs[s.cur],tot=s.qs.length,el=document.getElementById(cid);
+  if(!el)return;
+  var pct=Math.round((s.score/tot)*100);
+  var passThresh=Math.round(s.qs.length*0.7);
+  el.innerHTML='<div class="card-hd"><div class="card-ic ic-b">❓</div><div><div class="card-ttl">'+(title||'Luyện tập')+'</div><div class="card-sub">'+(sub||'')+'</div></div><div style="margin-left:auto;font-size:11.5px;color:var(--muted);text-align:right;white-space:nowrap">Điểm: '+s.score+'/'+s.qs.length+'<br><span style="color:var(--green)">Đạt: ≥'+passThresh+'</span></div></div>'+
+  '<div class="qbar"><div class="qbar-f" style="width:'+pct+'%"></div></div>'+
+  '<div class="qnum"><span>Câu '+(s.cur+1)+'/'+tot+'</span><span>Điểm: '+s.score+'/'+tot+'</span></div>'+
+  '<div class="qq">'+(s.cur+1)+'. '+q.q+'</div>'+
+  '<div class="opts">'+q.opts.map((o,i)=>'<button class="opt" id="'+cid+'-o'+i+'" onclick="pickQ(\''+cid+'\','+i+')">'+String.fromCharCode(65+i)+'. '+o+'</button>').join('')+'</div>'+
+  '<div class="qfb" id="'+cid+'-fb"></div>'+
+  '<div class="qnav"><span style="font-size:11px;color:var(--muted)">'+s.cur+'/'+tot+' hoàn thành</span>'+
+  '<button class="btn bp bsm" id="'+cid+'-nx" onclick="nextQ(\''+cid+'\',\''+encodeURIComponent(title||'')+'\',\''+encodeURIComponent(sub||'')+'\')" style="display:none">Câu tiếp →</button></div>';
+}
+function pickQ(cid,ch){
+  var s=QS[cid]; if(s.done)return; s.done=true;
+  var q=s.qs[s.cur],ok=(ch===q.ans); if(ok)s.score++;
+  for(var i=0;i<q.opts.length;i++){var b=document.getElementById(cid+'-o'+i);b.disabled=true;if(i===q.ans)b.classList.add('ok');else if(i===ch&&!ok)b.classList.add('ng');}
+  var fb=document.getElementById(cid+'-fb');
+  fb.textContent=(ok?'✅ Đúng! ':'❌ Sai. Đáp án: '+String.fromCharCode(65+q.ans)+'. ')+(q.ex||'');
+  fb.className='qfb show '+(ok?'ok':'ng');
+  document.getElementById(cid+'-nx').style.display='inline-flex';
+}
+function nextQ(cid,t,s2){
+  var s=QS[cid]; s.cur++; s.done=false;
+  if(s.cur>=s.qs.length){
+    var pct=Math.round((s.score/s.qs.length)*100);
+    var pass=pct>=70;
+    var msg=pct>=90?'🏆 Xuất sắc!':pct>=80?'🌟 Rất tốt!':pct>=70?'✅ Đạt yêu cầu!':pct>=50?'⚠️ Chưa đạt':'❌ Chưa đạt';
+    var tip=pct>=90?'Em đã nắm vững chuyên đề này! Có thể chuyển sang chủ điểm tiếp theo.':
+            pct>=80?'Gần hoàn hảo rồi! Xem lại vài câu sai để đạt 90%.':
+            pct>=70?'Đã qua chuyên đề. Ôn thêm để chắc hơn nhé.':
+            pct>=50?'Chưa đủ 70%. Hãy xem lại lý thuyết và làm lại.':
+            'Dưới 50%. Cần đọc kỹ phần lý thuyết trước khi luyện tiếp.';
+    var passThresh=Math.round(s.qs.length*0.7);
+    var el=document.getElementById(cid);
+    var rb=document.createElement('div');
+    rb.className='result';
+    rb.style.border='3px solid '+(pass?'var(--green)':'var(--red)');
+    rb.innerHTML=
+      '<div style="font-size:14px;font-weight:800;letter-spacing:.3px;color:'+(pass?'var(--green)':'var(--red)')+'">'+
+      (pass?'✅ QUA CHUYÊN ĐỀ ':'❌ CHƯA QUA CHUYÊN ĐỀ ')+'</div>'+
+      '<div class="result-sc" style="color:'+(pass?'var(--green)':'var(--red)')+'">'+s.score+'/'+s.qs.length+'</div>'+
+      '<div style="font-size:16px;margin:5px 0">'+msg+'</div>'+
+      '<div style="font-size:12.5px;color:var(--muted);margin-bottom:10px">'+pct+'%  ·  Ngưỡng đạt: 70% ('+passThresh+'/'+s.qs.length+' câu)</div>'+
+      '<div style="font-size:13px;padding:9px 13px;border-radius:9px;background:'+(pass?'#ecfdf5':'#fff1f2')+
+      ';color:'+(pass?'#065f46':'#9f1239')+';margin-bottom:12px;text-align:left;line-height:1.6">'+tip+'</div>';
+    var bw=document.createElement('div');
+    bw.style.cssText='display:flex;gap:8px;justify-content:center;flex-wrap:wrap';
+    var b1=document.createElement('button');
+    b1.className='btn bp'; b1.textContent='🔄 Làm lại';
+    b1.onclick=(function(c,tt,ss){return function(){resetQ(c,tt,ss);};})(cid,t,s2);
+    bw.appendChild(b1);
+    if(!pass){
+      var b2=document.createElement('button');
+      b2.className='btn bo'; b2.textContent='📖 Xem lý thuyết';
+      var tpage=cid==='qz-present'?'g-present':cid==='qz-future'?'g-future':
+                cid==='qz-modal'?'g-modal':cid==='qz-pronoun'?'g-pronoun':
+                cid==='qz-cond'?'g-cond':cid==='qz-conj'?'g-conj':'p-theory';
+      b2.onclick=function(){nav(tpage);};
+      bw.appendChild(b2);
+    }
+    rb.appendChild(bw);
+    el.appendChild(rb);
+    return;
+  }
+  renderQ(cid,decodeURIComponent(t),decodeURIComponent(s2));
+}
+function resetQ(cid,t,s2){QS[cid].cur=0;QS[cid].score=0;QS[cid].done=false;renderQ(cid,decodeURIComponent(t),decodeURIComponent(s2));}
+
+// ── ALL QUIZ DATA ──
+var Qpresent=[
+  {q:"Be careful! The teacher _____ at you.",opts:["look","looks","is looking","looked"],ans:2,ex:"Đang xảy ra → HTTD: is looking"},
+  {q:"He usually _____ the trees in the morning.",opts:["water","waters","is watering","watered"],ans:1,ex:"usually + thói quen → HTĐ; he → waters"},
+  {q:"They always _____ noise in the class.",opts:["make","makes","is making","made"],ans:0,ex:"always + they → make (không thêm s)"},
+  {q:"Is she listening to the radio now?",opts:["Do","Does","Is","Are"],ans:2,ex:"now → HTTD; she → Is she listening?"},
+  {q:"The sun _____ in the East.",opts:["rises","rise","is rising","rose"],ans:0,ex:"Sự thật → HTĐ; the sun → rises"},
+  {q:"Someone _____ at the door right now.",opts:["knock","knocks","is knocking","knocked"],ans:2,ex:"right now → HTTD: is knocking"},
+  {q:"My father _____ News every evening.",opts:["watch","watches","is watching","watched"],ans:1,ex:"every evening = thói quen; father → watches"},
+  {q:"Jim loves animals, so he likes _____ the Animal programme.",opts:["watch","watching","to watch","watched"],ans:1,ex:"likes + V-ing → watching"},
+  {q:"Look! The dog _____ in the garden.",opts:["run","runs","is running","ran"],ans:2,ex:"Look! → HTTD: is running"},
+  {q:"How much time do you _____ watching television?",opts:["spending","spend","to spend","spent"],ans:1,ex:"do + V nguyên thể → spend"},
+  {q:"She never _____ to school by bus.",opts:["go","goes","is going","went"],ans:1,ex:"never + thói quen → HTĐ; she → goes"},
+  {q:"Listen! Someone _____ the piano upstairs.",opts:["plays","play","is playing","played"],ans:2,ex:"Listen! → HTTD: is playing"},
+  {q:"Water _____ at 100 degrees Celsius.",opts:["boil","boils","is boiling","boiled"],ans:1,ex:"Sự thật khoa học → HTĐ: boils"},
+  {q:"Be quiet! The baby _____.",opts:["sleep","sleeps","is sleeping","slept"],ans:2,ex:"Đang xảy ra → HTTD: is sleeping"},
+  {q:"He _____ to school on Sundays. (not/go)",opts:["doesn't go","don't go","isn't going","not go"],ans:0,ex:"Thói quen phủ định: doesn't go"},
+  {q:"_____ she listen to the radio? (now)",opts:["Do","Does","Is","Are"],ans:2,ex:"now → HTTD câu hỏi: Is she listening?"},
+  {q:"He usually _____ (water) the trees in the morning.",opts:["water","waters","is watering","watered"],ans:1,ex:"usually + he → waters (HTĐ)"},
+  {q:"_____ the sun rise in the East? (HTĐ)",opts:["Does","Do","Is","Are"],ans:0,ex:"HTĐ câu hỏi Yes/No: Does + it + V?"},
+  {q:"My friends _____ (not/study) on weekends.",opts:["don't study","doesn't study","aren't studying","not study"],ans:0,ex:"Thói quen phủ định + they → don't study"},
+  {q:"I _____ (not/understand) this lesson right now.",opts:["don't understand","doesn't understand","am not understanding","not understand"],ans:0,ex:"Trạng thái (stative verb) → HTĐ phủ định"}
+];
+var Qfuture=[
+  {q:"In the future, robots _____ all the housework for us.",opts:["are doing","will do","were doing","do"],ans:1,ex:"Tương lai dự đoán → will do"},
+  {q:"She hopes that she _____ a new smartphone soon.",opts:["has","is having","will have","is going to have"],ans:2,ex:"hopes + tương lai → will have"},
+  {q:"Look at those dark clouds! It _____ rain.",opts:["will","is going to","might","can"],ans:1,ex:"Có bằng chứng (dark clouds) → be going to"},
+  {q:"I am not sure where to go. I _____ go to Da Lat.",opts:["will","am going to","might","should"],ans:2,ex:"Not sure → không chắc → might"},
+  {q:"Next month is her birthday. She _____ some friends to her party.",opts:["invite","invites","is going to invite","will invite"],ans:2,ex:"Kế hoạch đã có → be going to"},
+  {q:"There _____ be a meeting on Friday because the teacher is ill.",opts:["might not","will not","cannot","should not"],ans:0,ex:"Có thể không có → might not"},
+  {q:"I am sure you _____ like that film. It is very frightening.",opts:["will","won't","might","might not"],ans:1,ex:"I'm sure + phủ định → won't"},
+  {q:"John is not in class. I think he _____ sick.",opts:["might","might be","will","will be"],ans:1,ex:"Đoán + adj sick → might be"},
+  {q:"Turn on your laptop tonight. We _____ chat a little bit.",opts:["will","won't","might","shall"],ans:0,ex:"Lời hứa/kế hoạch → will"},
+  {q:"I am not sure. I _____ go to the gym or stay at home.",opts:["will","am going to","might","should"],ans:2,ex:"Not sure → might"},
+  {q:"Look at those clouds! It _____ rain any minute.",opts:["will","is going to","might","can"],ans:1,ex:"Bằng chứng rõ ràng → be going to"},
+  {q:"In 2050, people _____ on Mars.",opts:["will live","are living","lived","live"],ans:0,ex:"Dự đoán tương lai → will live"},
+  {q:"We are afraid we _____ move to our new house next month.",opts:["might not","might not to","must not","should not"],ans:0,ex:"Có thể không → might not"},
+  {q:"She _____ a new smartphone in the near future.",opts:["has","is having","will have","is going to have"],ans:2,ex:"Hy vọng tương lai → will have"},
+  {q:"I will buy a weather clock when I _____ enough money.",opts:["saves","will save","save","saved"],ans:2,ex:"Mệnh đề thời gian (when) → HTĐ: save"},
+  {q:"Will you talk to Mr. Wilson? – No, I _____.",opts:["won't","will","might","should"],ans:0,ex:"Trả lời phủ định với will → won't"},
+  {q:"Ba is in his room. He _____ the guitar now.",opts:["is playing","was playing","played","will play"],ans:0,ex:"now → HTTD: is playing"},
+  {q:"Next month is Lien's birthday. She _____ some friends to her birthday party.",opts:["invite","invites","is going to invite","will invite"],ans:2,ex:"Kế hoạch → be going to invite"},
+  {q:"The sky is very dark. I think it _____ rain soon.",opts:["will","is going to","might","can"],ans:1,ex:"Bằng chứng (dark sky) → be going to"},
+  {q:"I hope I _____ find it.",opts:["will","could","shall","must"],ans:0,ex:"Hope + tương lai → will"}
+];
+var Qmodal=[
+  {q:"All students _____ wear their uniforms to school.",opts:["should","will","may","must"],ans:3,ex:"Quy định bắt buộc → must"},
+  {q:"Shall we go to the beach today?",opts:["Shall","Will","Might","Should"],ans:0,ex:"Gợi ý → Shall we...?"},
+  {q:"Our dog is amazing – it _____ sing!",opts:["should","must","can","might"],ans:2,ex:"Khả năng thực sự → can"},
+  {q:"Bring your umbrella – it _____ rain later.",opts:["can","must","might","should"],ans:2,ex:"Có thể xảy ra → might"},
+  {q:"Young people _____ obey their parents.",opts:["must","will","may","ought to"],ans:3,ex:"ought to = should = nên"},
+  {q:"You _____ draw on the walls, please.",opts:["Do","Don't","Should","Shouldn't"],ans:1,ex:"Don't + V nguyên thể = cấm"},
+  {q:"We _____ wash our hands before meals.",opts:["could","can","should","might"],ans:2,ex:"Lời khuyên → should"},
+  {q:"Do not phone Ann now. She _____ be having lunch.",opts:["can","must","has to","might"],ans:3,ex:"Có lẽ đang ăn → might"},
+  {q:"_____ I carry that bag for you? – Thanks!",opts:["May","Shall","Will","Should"],ans:1,ex:"Shall I = đề nghị giúp đỡ lịch sự"},
+  {q:"You _____ to write them today.",opts:["should","have","must","ought"],ans:3,ex:"ought to + V: ought to write"},
+  {q:"There is no sound from the radio. It _____ broken.",opts:["will","will be","might be","might"],ans:2,ex:"Đoán về trạng thái → might be + adj"},
+  {q:"Leave early so that you _____ catch the bus.",opts:["didn't","shouldn't","won't","mustn't"],ans:2,ex:"Leave early OR miss the bus → won't"},
+  {q:"We _____ have time to help you tomorrow.",opts:["may","will","must","could"],ans:0,ex:"Có thể có thời gian → may"},
+  {q:"I hope I _____ find it soon.",opts:["will","could","shall","must"],ans:0,ex:"Hope + positive future → will"},
+  {q:"All students _____ wear uniform. It is the rule.",opts:["should","will","may","must"],ans:3,ex:"Quy định bắt buộc → must"},
+  {q:"It is cold outside. You _____ wear a coat.",opts:["must","should","might","can"],ans:1,ex:"Lời khuyên → should"},
+  {q:"_____ we go to the cinema tonight?",opts:["Shall","Will","Might","Could"],ans:0,ex:"Đề nghị cùng làm gì → Shall we?"},
+  {q:"You _____ not smoke in this area.",opts:["must","should","can","might"],ans:0,ex:"Cấm hút thuốc → must not"},
+  {q:"He _____ be at home. His light is on.",opts:["must","might","can","should"],ans:1,ex:"Có lẽ ở nhà (vì đèn bật) → might"},
+  {q:"_____ you help me with this exercise?",opts:["Will","Shall","Must","Ought"],ans:0,ex:"Yêu cầu lịch sự → Will you help?"}
+];
+var Qpronoun=[
+  {q:"This is _____ pen. _____ is on that table.",opts:["my – Yours","mine – Your","my – Your","mine – Yours"],ans:0,ex:"my + pen (trước DT); Yours đứng một mình"},
+  {q:"This laptop is _____. That one is _____.",opts:["his – her","his – hers","him – her","his – him"],ans:1,ex:"Đứng một mình → đại từ SH: his, hers"},
+  {q:"A bird has two wings on each side of _____ body.",opts:["it's","its","their","it"],ans:1,ex:"its = của nó | it's = it is"},
+  {q:"Jane has done her work, but I am saving _____ until later.",opts:["hers","her","mine","my"],ans:2,ex:"mine = my work → đại từ SH đứng một mình"},
+  {q:"Mary has _____ car, and Peter has _____.",opts:["hers – his","her – him","hers – him","her – his"],ans:0,ex:"Đứng một mình → hers, his"},
+  {q:"He has a cat. _____ name is Cherry.",opts:["It's","Its","Their","It"],ans:1,ex:"Its = tính từ SH của nó"},
+  {q:"We gave them _____ ID number, and they gave us _____.",opts:["ours – theirs","our – theirs","our – their","ours – their"],ans:1,ex:"our + ID (trước DT); theirs đứng một mình"},
+  {q:"_____ pen is broken. Can I borrow _____?",opts:["My – yours","My – your","Mine – your","Mine – yours"],ans:0,ex:"My + pen; borrow yours (thay your pen)"},
+  {q:"_____ computer is a laptop, but _____ is a desktop.",opts:["Hers – you","Her – your","My – yours","Mine – yours"],ans:2,ex:"My + computer (tính từ SH); yours đứng một mình"},
+  {q:"Have you got _____ pen, or would you like to borrow _____?",opts:["your – mine","yours – my","yours – mine","your – my"],ans:0,ex:"your + pen (tính từ SH); borrow mine (đại từ SH)"},
+  {q:"_____ cat is adorable. _____ is adorable too.",opts:["Your – My","Your – Mine","Yours – Mine","Yours – My"],ans:1,ex:"Your + cat (tính từ SH); Mine đứng một mình"},
+  {q:"My face looks like _____ face.",opts:["she","her","hers","herself"],ans:1,ex:"Trước DT (face) → tính từ SH: her"},
+  {q:"It is not _____ fault. It is _____.",opts:["your – mine","yours – mine","your – my","yours – my"],ans:0,ex:"your + fault (tính từ SH); mine đứng một mình"},
+  {q:"I lost my pencil. Can I have one of _____?",opts:["your","you","yours","her"],ans:2,ex:"one of yours = đại từ SH"},
+  {q:"This is not _____ car. _____ is black.",opts:["my – My","my – Mine","mine – My","mine – I"],ans:0,ex:"my + car (tính từ SH); Mine đứng một mình"},
+  {q:"Has the cat had _____ food?",opts:["its","it","it's","their"],ans:0,ex:"its = của nó (tính từ SH)"},
+  {q:"These books are ours. Those books are _____.",opts:["their","theirs","them","they"],ans:1,ex:"Đứng một mình thay those books → theirs"},
+  {q:"Is this _____ umbrella? No, _____ is at home.",opts:["your – mine","your – my","yours – mine","yours – my"],ans:0,ex:"your + umbrella (trước DT); mine đứng một mình"},
+  {q:"We gave _____ address and they gave us _____.",opts:["our – theirs","ours – their","our – their","ours – theirs"],ans:0,ex:"our + address (trước DT); theirs đứng một mình"},
+  {q:"She and I are good friends. _____ names are Mary and Lan.",opts:["Our","We","Their","Her"],ans:0,ex:"She and I = we → Our names"}
+];
+var Qcond=[
+  {q:"If it _____ tomorrow, I will stay at home.",opts:["will rain","rains","rained","is raining"],ans:1,ex:"Mệnh đề IF → HTĐ: rains"},
+  {q:"If we _____ waste paper, we will save trees.",opts:["recycle","recycled","will recycle","recycling"],ans:0,ex:"IF + HTĐ → recycle"},
+  {q:"_____ you run, you won't catch the bus.",opts:["If","Unless","Although","Because"],ans:1,ex:"Unless = If not"},
+  {q:"If he _____ much free time, he will watch TV more.",opts:["have","has","had","having"],ans:1,ex:"IF + HTĐ: he → has"},
+  {q:"You _____ fail the exam if you don't study.",opts:["will","would","might","should"],ans:0,ex:"Mệnh đề chính → will"},
+  {q:"If more people cycle, there will be _____ air pollution.",opts:["much","more","less","little"],ans:2,ex:"Ít ô nhiễm hơn → less (uncountable)"},
+  {q:"If you _____ the lights, you will save electricity.",opts:["turn off","turned off","will turn off","turning off"],ans:0,ex:"IF + HTĐ: turn off"},
+  {q:"I won't lend you money _____ you promise to pay back.",opts:["in case","if","otherwise","unless"],ans:3,ex:"unless = if not"},
+  {q:"If he _____ a temperature, he should see the doctor.",opts:["have","has","had","having"],ans:1,ex:"IF + HTĐ: he → has"},
+  {q:"If she _____ a lot of money, she will fly to New York.",opts:["earns","earn","earned","will earn"],ans:0,ex:"IF + HTĐ, she → earns"},
+  {q:"If you _____ your homework, you can watch TV now.",opts:["finished","have finished","finish","will finish"],ans:2,ex:"IF + HTĐ: finish"},
+  {q:"David will leave for Paris if the weather _____ fine.",opts:["is","will be","were","had been"],ans:0,ex:"IF + HTĐ: is (không dùng will)"},
+  {q:"If we plant more trees, we will have more _____ to breathe.",opts:["oxygen","water","food","electricity"],ans:0,ex:"Trees → oxygen = ô-xy"},
+  {q:"If someone _____ into the store, smile and say May I help you?",opts:["comes","came","will come","would come"],ans:0,ex:"IF + HTĐ: comes"},
+  {q:"He won't win the race unless he _____ faster.",opts:["runs","run","will run","is running"],ans:0,ex:"Unless he runs = if he doesn't run → runs"},
+  {q:"If you _____ away, I will call the police.",opts:["don't go","won't go","didn't go","hadn't gone"],ans:0,ex:"IF + HTĐ phủ định: don't go"},
+  {q:"What _____ if my parachute does not open?",opts:["happen","will happen","happens","would happen"],ans:1,ex:"Mệnh đề chính với will: will happen"},
+  {q:"If you _____ hard, you will pass the exam.",opts:["study","studied","will study","are studying"],ans:0,ex:"IF + HTĐ: study"},
+  {q:"If it _____ on Sunday, we will stay at home.",opts:["rains","will rain","rained","is raining"],ans:0,ex:"IF + HTĐ: rains"},
+  {q:"We will go to the beach if the weather _____ nice.",opts:["is","will be","was","were"],ans:0,ex:"IF + HTĐ: is"}
+];
+var Qconj=[
+  {q:"I have to go out, _____ I cannot watch TV tonight.",opts:["but","so","although","or"],ans:1,ex:"Kết quả → so"},
+  {q:"I want to buy a jacket, _____ I don't have money.",opts:["and","so","but","because"],ans:2,ex:"Tương phản → but"},
+  {q:"Fruit tastes good _____ it's healthy.",opts:["but","so","or","and"],ans:3,ex:"Thêm 2 ưu điểm → and"},
+  {q:"Our team couldn't win, _____ they played very well.",opts:["so","despite","because","although"],ans:3,ex:"Mặc dù chơi tốt vẫn không thắng → although"},
+  {q:"I like science channels _____ I can discover many things.",opts:["but","so","because","although"],ans:2,ex:"Nguyên nhân → because"},
+  {q:"Study hard, _____ you won't pass the exam.",opts:["and","but","or","so"],ans:2,ex:"or = nếu không thì"},
+  {q:"We have a test on Monday, _____ I will study this weekend.",opts:["and","but","so","because"],ans:2,ex:"Kết quả → so"},
+  {q:"People in Tokyo are very polite _____ friendly.",opts:["or","and","but","so"],ans:1,ex:"Cả hai đặc điểm tốt → and"},
+  {q:"I was hungry, _____ I ate a sandwich.",opts:["but","so","although","because"],ans:1,ex:"Kết quả của đói → so"},
+  {q:"She did well in the test _____ she didn't study much.",opts:["so","because","although","and"],ans:2,ex:"Mặc dù không học nhiều vẫn làm tốt → although"},
+  {q:"Turn off the lights _____ you go to bed.",opts:["because","when","unless","although"],ans:1,ex:"Thời điểm → when"},
+  {q:"He wanted to buy a car _____ he saved his money.",opts:["so","but","because","although"],ans:0,ex:"Muốn mua xe → vì vậy tiết kiệm tiền → so"},
+  {q:"I love watching documentaries _____ they are very informative.",opts:["but","or","because","although"],ans:2,ex:"Nguyên nhân → because"},
+  {q:"She was tired _____ she kept working.",opts:["so","because","but","and"],ans:2,ex:"Mặc dù mệt vẫn làm → but (= although)"},
+  {q:"He is smart _____ lazy.",opts:["or","and","but","so"],ans:2,ex:"Tương phản: thông minh nhưng lười → but"},
+  {q:"The weather was bad _____ we stayed inside.",opts:["but","so","because","although"],ans:1,ex:"Thời tiết xấu → vì vậy ở nhà → so"},
+  {q:"Work hard _____ you will succeed.",opts:["so","and","but","because"],ans:1,ex:"Work hard AND you will succeed = kết quả tích cực"},
+  {q:"I didn't go to school _____ I was sick.",opts:["so","but","because","although"],ans:2,ex:"Nguyên nhân: sick → didn't go → because"},
+  {q:"She likes coffee _____ he prefers tea.",opts:["so","and","but","because"],ans:2,ex:"Tương phản: coffee vs tea → but"},
+  {q:"I forgot my umbrella _____ I got wet.",opts:["but","so","because","although"],ans:1,ex:"Quên ô → vì vậy bị ướt → so"}
+];
+var Qph1=[
+  {q:"Chọn từ phát âm phần gạch chân KHÁC: A. cr<u>ow</u>d  B. c<u>ow</u>  C. sn<u>ow</u>  D. sh<u>ow</u>er",opts:["crowd","cow","snow","shower"],ans:2,ex:"snow /əʊ/ – crowd/cow/shower đều /aʊ/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>Th</u>ailand  B. <u>th</u>ank  C. six<u>th</u>  D. <u>th</u>ough",opts:["Thailand","thank","sixth","though"],ans:3,ex:"though /ð/ – còn lại /θ/"},
+  {q:"Chọn từ phát âm KHÁC: A. design<u>ed</u>  B. receiv<u>ed</u>  C. reward<u>ed</u>  D. cycl<u>ed</u>",opts:["designed","received","rewarded","cycled"],ans:2,ex:"rewarded /ɪd/ – còn lại /d/"},
+  {q:"Chọn từ phát âm KHÁC: A. f<u>i</u>nd  B. des<u>i</u>gn  C. typ<u>i</u>cal  D. h<u>i</u>gh",opts:["find","design","typical","high"],ans:2,ex:"typical /ɪ/ – find/design/high đều /aɪ/"},
+  {q:"Chọn từ phát âm KHÁC: A. wea<u>th</u>er  B. <u>th</u>ink  C. <u>th</u>ank  D. ma<u>th</u>",opts:["weather","think","thank","math"],ans:0,ex:"weather /ð/ – còn lại /θ/"},
+  {q:"Chọn từ phát âm KHÁC: A. sh<u>ow</u>  B. kn<u>ow</u>  C. c<u>ow</u>  D. thr<u>ow</u>",opts:["show","know","cow","throw"],ans:2,ex:"cow /aʊ/ – show/know/throw đều /əʊ/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>c</u>ity  B. <u>c</u>ycle  C. <u>c</u>ontinent  D. ni<u>c</u>e",opts:["city","cycle","continent","nice"],ans:2,ex:"continent /k/ – city/cycle/nice đều /s/"},
+  {q:"Chọn từ phát âm KHÁC: A. watc<u>hed</u>  B. walk<u>ed</u>  C. visit<u>ed</u>  D. wash<u>ed</u>",opts:["watched","walked","visited","washed"],ans:2,ex:"visited /ɪd/ – watched/walked/washed đều /t/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>th</u>ough  B. wea<u>th</u>er  C. <u>th</u>ink  D. toge<u>th</u>er",opts:["though","weather","think","together"],ans:2,ex:"think /θ/ – though/weather/together đều /ð/"},
+  {q:"Chọn từ phát âm KHÁC: A. b<u>ow</u>l  B. p<u>ou</u>nd  C. h<u>ou</u>se  D. t<u>ow</u>n",opts:["bowl","pound","house","town"],ans:0,ex:"bowl /əʊ/ – pound/house/town đều /aʊ/"},
+  {q:"Chọn từ phát âm KHÁC: A. n<u>oi</u>sy  B. c<u>oi</u>n  C. t<u>or</u>toise  D. v<u>oi</u>ce",opts:["noisy","coin","tortoise","voice"],ans:2,ex:"tortoise /ɔː/ – noisy/coin/voice đều /ɔɪ/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>h</u>ouse  B. <u>h</u>igh  C. e<u>xh</u>aust  D. <u>h</u>old",opts:["house","high","exhaust","hold"],ans:2,ex:"exhaust: h câm – còn lại h được phát âm /h/"},
+  {q:"Chọn từ phát âm KHÁC: A. teach<u>er</u>  B. weath<u>er</u>  C. recov<u>er</u>  D. feath<u>er</u>",opts:["teacher","weather","recover","feather"],ans:2,ex:"recover /ɪ/ – teacher/weather/feather đều /ə/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>a</u>go  B. pot<u>a</u>to  C. c<u>o</u>ld  D. h<u>o</u>me",opts:["ago","potato","cold","home"],ans:0,ex:"ago /ə/ – potato/cold/home đều /əʊ/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>ch</u>annel  B. <u>ch</u>emist  C. <u>ch</u>air  D. <u>ch</u>oose",opts:["channel","chemist","chair","choose"],ans:1,ex:"chemist /k/ – channel/chair/choose đều /tʃ/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>sch</u>ool  B. <u>ch</u>annel  C. <u>ch</u>air  D. <u>ch</u>eck",opts:["school","channel","chair","check"],ans:0,ex:"school /k/ – channel/chair/check đều /tʃ/"},
+  {q:"Chọn từ phát âm KHÁC: A. designed  B. received  C. rewarded  D. watched",opts:["designed","received","rewarded","watched"],ans:2,ex:"rewarded /ɪd/ – designed/received /d/, watched /t/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>o</u>n  B. <u>o</u>nly  C. <u>o</u>pen  D. <u>o</u>nce",opts:["on","only","open","once"],ans:0,ex:"on /ɒ/ – only/open/once đều có /əʊ/ ở âm o"},
+  {q:"Chọn từ phát âm KHÁC: A. h<u>ear</u>  B. id<u>ea</u>  C. car<u>eer</u>  D. b<u>each</u>",opts:["hear","idea","career","beach"],ans:3,ex:"beach /iː/ – hear/idea/career đều /ɪə/"},
+  {q:"Chọn từ phát âm KHÁC: A. <u>w</u>atch  B. <u>w</u>alk  C. <u>w</u>ork  D. <u>w</u>rite",opts:["watch","walk","work","write"],ans:3,ex:"write: w câm – watch/walk/work đều phát âm /w/"}
+];
+var Qph2=[
+  {q:"Trọng âm KHÁC: A. cartoon  B. funny  C. little  D. channel",opts:["cartoon","funny","little","channel"],ans:0,ex:"cartoon nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. leadership  B. animated  C. comedy  D. invader",opts:["leadership","animated","comedy","invader"],ans:3,ex:"invader nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. shopping  B. building  C. tower  D. result",opts:["shopping","building","tower","result"],ans:3,ex:"result nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. equipment  B. exercise  C. volleyball  D. usually",opts:["equipment","exercise","volleyball","usually"],ans:0,ex:"equipment nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. profit  B. comfort  C. apply  D. lovely",opts:["profit","comfort","apply","lovely"],ans:2,ex:"apply nhấn âm 2; profit/comfort/lovely nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. Africa  B. commercial  C. humorous  D. literature",opts:["Africa","commercial","humorous","literature"],ans:1,ex:"commercial nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. manage  B. report  C. resort  D. undo",opts:["manage","report","resort","undo"],ans:0,ex:"manage nhấn âm 1; report/resort/undo nhấn âm 2"},
+  {q:"Trọng âm KHÁC: A. Vietnamese  B. general  C. president  D. character",opts:["Vietnamese","general","president","character"],ans:0,ex:"Vietnamese nhấn âm 3; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. repeat  B. create  C. creature  D. receipt",opts:["repeat","create","creature","receipt"],ans:2,ex:"creature nhấn âm 1; repeat/create/receipt nhấn âm 2"},
+  {q:"Trọng âm KHÁC: A. hospital  B. recommend  C. pottery  D. telephone",opts:["hospital","recommend","pottery","telephone"],ans:1,ex:"recommend nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. dirty  B. around  C. noisy  D. peaceful",opts:["dirty","around","noisy","peaceful"],ans:1,ex:"around nhấn âm 2; dirty/noisy/peaceful nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. design  B. postcard  C. bamboo  D. refine",opts:["design","postcard","bamboo","refine"],ans:1,ex:"postcard nhấn âm 1; design/bamboo/refine nhấn âm 2"},
+  {q:"Trọng âm KHÁC: A. tennis  B. camera  C. soccer  D. unhappy",opts:["tennis","camera","soccer","unhappy"],ans:3,ex:"unhappy nhấn âm 2; tennis/camera/soccer nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. number  B. thirteen  C. expensive  D. address",opts:["number","thirteen","expensive","address"],ans:0,ex:"number nhấn âm 1; thirteen/expensive/address nhấn âm 2"},
+  {q:"Trọng âm KHÁC: A. finish  B. highland  C. highway  D. financial",opts:["finish","highland","highway","financial"],ans:3,ex:"financial nhấn âm 2; finish/highland/highway nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. series  B. cartoon  C. country  D. nation",opts:["series","cartoon","country","nation"],ans:1,ex:"cartoon nhấn âm 2; series/country/nation nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. recycle  B. recognize  C. national  D. marathon",opts:["recycle","recognize","national","marathon"],ans:0,ex:"recycle nhấn âm 2; recognize/national/marathon nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. yoga  B. music  C. relax  D. hobby",opts:["yoga","music","relax","hobby"],ans:2,ex:"relax nhấn âm 2; yoga/music/hobby nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. historic  B. visitor  C. skyscraper  D. dangerous",opts:["historic","visitor","skyscraper","dangerous"],ans:0,ex:"historic nhấn âm 2; visitor/skyscraper/dangerous nhấn âm 1"},
+  {q:"Trọng âm KHÁC: A. restaurant  B. century  C. amazing  D. prizewinner",opts:["restaurant","century","amazing","prizewinner"],ans:2,ex:"amazing nhấn âm 2; restaurant/century/prizewinner nhấn âm 1"}
+]
+
+var Qmc=[
+  {q:"Manchester is famous _____ its football teams.",opts:["in","with","for","as"],ans:2,ex:"famous for = nổi tiếng về"},
+  {q:"Oxford University was built _____ the 12th century.",opts:["in","of","at","on"],ans:0,ex:"built in + thế kỷ"},
+  {q:"The Statue of Liberty is a famous _____ of America.",opts:["design","award","creature","symbol"],ans:3,ex:"symbol = biểu tượng"},
+  {q:"Asia is one of the seven _____ in the world.",opts:["landmarks","continents","palaces","towers"],ans:1,ex:"7 continents = 7 châu lục"},
+  {q:"It is common _____ by car among European countries.",opts:["travelling","travel","travelled","to travel"],ans:3,ex:"It is common + to + V"},
+  {q:"I think she _____ sick today – she looks pale.",opts:["might","might be","will","will be"],ans:1,ex:"Đoán + adj sick → might be"},
+  {q:"There is a famous egg-shaped _____ in London.",opts:["build","building","builder","built"],ans:1,ex:"building = danh từ (tòa nhà)"},
+  {q:"Roses are often considered to _____ love.",opts:["symbol","symbolize","symbolization","symbolic"],ans:1,ex:"considered to + V nguyên thể → symbolize"},
+  {q:"Angkor has been listed as a UNESCO World _____.",opts:["Wonder","Common","Country","Heritage"],ans:3,ex:"UNESCO World Heritage = Di sản thế giới"},
+  {q:"Why don't we _____ old objects for candies?",opts:["swap","raise","wrap","recycle"],ans:0,ex:"swap = trao đổi"},
+  {q:"If more people cycle, there will be _____ air pollution.",opts:["much","more","less","little"],ans:2,ex:"Ít ô nhiễm hơn → less (uncountable)"},
+  {q:"Turn _____ the lights when you go out.",opts:["of","off","on","up"],ans:1,ex:"turn off = tắt"},
+  {q:"Pelé was born _____ October 21st, 1940.",opts:["in","on","at","by"],ans:1,ex:"born on + ngày cụ thể"},
+  {q:"We often go swimming _____ Sunday morning.",opts:["in","at","for","on"],ans:3,ex:"on + ngày/thứ"},
+  {q:"In team sports, the two teams _____ against each other.",opts:["are","do","make","compete"],ans:3,ex:"compete against = thi đấu với"},
+  {q:"He should leave soon, or he'll _____ the bus.",opts:["find","catch","miss","take"],ans:2,ex:"miss the bus = lỡ chuyến xe"},
+  {q:"Cartoons are not just _____ kids anymore.",opts:["with","about","to","for"],ans:3,ex:"for = dành cho"},
+  {q:"The Nobel Prize _____ awarded annually for distinguished work.",opts:["is","are","will be","was"],ans:0,ex:"The prize (singular) → is awarded (passive)"},
+  {q:"There are about 3,000 people _____ in the Old Town of Stockholm today.",opts:["live","to live","living","lived"],ans:2,ex:"people living = mệnh đề rút gọn (relative clause)"},
+  {q:"K-pop has gained _____ in Vietnam in recent years.",opts:["popular","popularly","unpopular","popularity"],ans:3,ex:"gained popularity = ngày càng phổ biến (danh từ sau gained)"}
+];
+var Qsyn=[
+  {q:"Từ ĐỒNG NGHĨA với <b>exciting</b>: 'Rio de Janeiro is an <b>exciting</b> city.'",opts:["dangerous","boring","interesting","expensive"],ans:2,ex:"exciting ≈ interesting = thú vị, hấp dẫn"},
+  {q:"Từ ĐỒNG NGHĨA với <b>clean</b>: 'The beaches in Sydney are <b>clean</b> and beautiful.'",opts:["clear","dirty","famous","fresh"],ans:0,ex:"clean ≈ clear = sạch sẽ, trong lành"},
+  {q:"Từ ĐỒNG NGHĨA với <b>invention</b>: 'Television is one of the most wonderful <b>inventions</b>.'",opts:["machine","discovery","object","person"],ans:1,ex:"invention ≈ discovery = sự phát minh/khám phá"},
+  {q:"Từ ĐỒNG NGHĨA với <b>monitor</b>: 'The appliance will <b>monitor</b> the weather forecast.'",opts:["ignore","control","destroy","create"],ans:1,ex:"monitor ≈ control = theo dõi, kiểm soát"},
+  {q:"Từ ĐỒNG NGHĨA với <b>quiet</b>: 'Lan loves the countryside because it is very <b>quiet</b>.'",opts:["silent","noisy","loud","crowded"],ans:0,ex:"quiet ≈ silent/peaceful = yên tĩnh"},
+  {q:"Từ ĐỒNG NGHĨA với <b>safe</b>: 'Melbourne is quite a <b>safe</b> city to live in.'",opts:["peaceful","secure","dirty","dangerous"],ans:1,ex:"safe ≈ secure = an toàn"},
+  {q:"Từ ĐỒNG NGHĨA với <b>lovely</b>: 'I had a <b>lovely</b> time in Nha Trang.'",opts:["common","well-known","popular","wonderful"],ans:3,ex:"lovely ≈ wonderful = tuyệt vời"},
+  {q:"Từ ĐỒNG NGHĨA với <b>intelligent</b>: 'Scientists will design more <b>intelligent</b> robots.'",opts:["weak","smart","useless","boring"],ans:1,ex:"intelligent ≈ smart = thông minh"},
+  {q:"Từ ĐỒNG NGHĨA với <b>fetch</b>: 'Start by getting your dog to <b>fetch</b> a ball.'",opts:["kick","chase","bring back","hide"],ans:2,ex:"fetch ≈ bring back = lấy và mang về"},
+  {q:"Từ ĐỒNG NGHĨA với <b>enchanting</b>: 'It was an <b>enchanting</b> sight.'",opts:["ugly","boring","beautiful","common"],ans:2,ex:"enchanting ≈ beautiful = quyến rũ, đẹp"},
+  {q:"Từ ĐỒNG NGHĨA với <b>appliance</b>: 'Smart home <b>appliances</b> have changed our lives.'",opts:["toys","devices","furniture","machines"],ans:1,ex:"appliance ≈ device = thiết bị"},
+  {q:"Từ ĐỒNG NGHĨA với <b>comfy</b>: 'I want to stay in my <b>comfy</b> bed.'",opts:["warm","comfortable","large","soft"],ans:1,ex:"comfy ≈ comfortable = thoải mái"}
+];
+var Qant=[
+  {q:"Từ TRÁI NGHĨA với <b>noisy</b>: 'The streets were very <b>noisy</b> throughout the night.'",opts:["crowded","busy","quiet","empty"],ans:2,ex:"noisy ↔ quiet = ồn ào ↔ yên tĩnh"},
+  {q:"Từ TRÁI NGHĨA với <b>ugly</b>: 'That modern building is so <b>ugly</b>!'",opts:["big","impressive","unattractive","beautiful"],ans:3,ex:"ugly ↔ beautiful = xấu ↔ đẹp"},
+  {q:"Từ TRÁI NGHĨA với <b>dangerous</b>: 'It is <b>dangerous</b> to walk around the city at night.'",opts:["safe","exciting","cold","popular"],ans:0,ex:"dangerous ↔ safe = nguy hiểm ↔ an toàn"},
+  {q:"Từ TRÁI NGHĨA với <b>delicious</b>: 'The dish is <b>delicious</b> with cheese.'",opts:["tasty","pleasant","fatty","awful"],ans:3,ex:"delicious ↔ awful = ngon ↔ tệ/kinh khủng"},
+  {q:"Từ TRÁI NGHĨA với <b>distant</b>: 'Television shows things in <b>distant</b> places.'",opts:["far","large","near","small"],ans:2,ex:"distant ↔ near = xa ↔ gần"},
+  {q:"Từ TRÁI NGHĨA với <b>clean</b>: 'My house uses <b>clean</b> energy to save the environment.'",opts:["dirty","fresh","bright","smart"],ans:0,ex:"clean ↔ dirty = sạch ↔ ô nhiễm"},
+  {q:"Từ TRÁI NGHĨA với <b>powerful</b>: 'Some people fear robots will become too <b>powerful</b>.'",opts:["strong","intelligent","weak","useful"],ans:2,ex:"powerful ↔ weak = mạnh ↔ yếu"},
+  {q:"Từ TRÁI NGHĨA với <b>reward</b>: 'Do not forget to <b>reward</b> the dog every time.'",opts:["punish","train","encourage","teach"],ans:0,ex:"reward ↔ punish = thưởng ↔ phạt"},
+  {q:"Từ TRÁI NGHĨA với <b>energetic</b>: 'For those who are <b>energetic</b>, they can use the steps.'",opts:["tired","excited","strong","happy"],ans:0,ex:"energetic ↔ tired = năng động ↔ mệt mỏi"},
+  {q:"Từ TRÁI NGHĨA với <b>modern</b>: 'There are many <b>modern</b> skyscrapers in the city center.'",opts:["new","ancient","updated","advanced"],ans:1,ex:"modern ↔ ancient/old = hiện đại ↔ cổ xưa"},
+  {q:"Từ TRÁI NGHĨA với <b>polluted</b>: 'The air in the city is heavily <b>polluted</b>.'",opts:["dirty","smoky","clean","fresh"],ans:2,ex:"polluted ↔ clean = ô nhiễm ↔ sạch"},
+  {q:"Từ TRÁI NGHĨA với <b>reduce</b>: 'We should <b>reduce</b> the amount of plastic we use.'",opts:["decrease","lessen","increase","cut"],ans:2,ex:"reduce ↔ increase = giảm ↔ tăng"}
+];
+var Qsent=[
+  {q:"Câu TƯƠNG ĐƯƠNG: 'You should work hard, or you won't pass the exam.'",opts:["If you work hard, you will pass the exam.","If you should work hard, you will pass.","If you worked hard, you will pass.","If you work hard, you pass."],ans:0,ex:"work hard OR fail → If work hard, WILL pass"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'I think it will snow tomorrow. I will go skiing.'",opts:["If it snows tomorrow, I won't go skiing.","If it snows tomorrow, I will go skiing.","If it won't snow tomorrow, I will go skiing.","If it snows, I go skiing."],ans:1,ex:"If snow → will go skiing = điều kiện loại 1"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'I am very busy today. I can't go to the cinema.'",opts:["I'm busy today because I can't go.","I'm busy today so I can't go.","I'm busy today although I can't go.","I'm busy today but I can't go."],ans:1,ex:"Nguyên nhân + kết quả: busy → can't go = SO"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'These boys are very naughty.'",opts:["What naughty boys!","How naughty boys!","What are these boys!","How are these boys!"],ans:0,ex:"What + (a/an) + adj + N: What naughty boys!"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'My sister can swim well. She can't play badminton.'",opts:["She can swim well so she can't play.","She can swim well but she can't play badminton.","She can both swim and can't play.","She can swim and play badminton."],ans:1,ex:"Tương phản: can swim BUT can't play → but"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'These boys are very naughty.' (cách khác)",opts:["How very naughty these boys are!","What a naughty boy!","How naughty the boys!","What naughty boys they are!"],ans:3,ex:"What + adj + N + they are! = What naughty boys they are!"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'He should leave soon, or he will miss the bus.'",opts:["If he doesn't leave soon, he will miss the bus.","If he leaves soon, he will miss the bus.","If he left soon, he would miss the bus.","Unless he leaves, he won't miss the bus."],ans:0,ex:"should leave OR miss → If doesn't leave → will miss"},
+  {q:"Câu TƯƠNG ĐƯƠNG: 'It is a boring story.'",opts:["What a boring story!","What is the story about?","How boring story is!","What is a boring story!"],ans:0,ex:"What a + adj + N! = What a boring story!"}
+];;
+// ── GLOSSARY DATA ──
+var glossD=[
+  {w:'documentary',ph:'/ˌdɒk.jəˈmen.tər.i/',cat:'tv',type:'n',mean:'phim tài liệu',syn:'film,report',ant:'',eg:'a documentary on global warming'},
+  {w:'cartoon',ph:'/kɑːˈtuːn/',cat:'tv',type:'n',mean:'phim hoạt hình',syn:'animation',ant:'',eg:'Cartoons are often for children.'},
+  {w:'entertaining',ph:'/ˌen.təˈteɪ.nɪŋ/',cat:'tv',type:'adj',mean:'hấp dẫn, vui',syn:'interesting, exciting',ant:'boring, dull',eg:'an entertaining show'},
+  {w:'educational',ph:'/ˌedʒ.ʊˈkeɪ.ʃən.əl/',cat:'tv',type:'adj',mean:'mang tính giáo dục',syn:'informative, instructive',ant:'useless',eg:'educational programs'},
+  {w:'discover',ph:'/dɪˈskʌv.ər/',cat:'tv',type:'v',mean:'khám phá',syn:'find, explore',ant:'hide, conceal',eg:'discover new things about life'},
+  {w:'restrict',ph:'/rɪˈstrɪkt/',cat:'tv',type:'v',mean:'hạn chế',syn:'limit, control',ant:'allow, permit',eg:'Parents restrict TV time.'},
+  {w:'landmark',ph:'/ˈlænd.mɑːk/',cat:'places',type:'n',mean:'địa danh nổi tiếng',syn:'monument, attraction',ant:'',eg:'The Eiffel Tower is a famous landmark.'},
+  {w:'symbol',ph:'/ˈsɪm.bəl/',cat:'places',type:'n',mean:'biểu tượng',syn:'sign, emblem, representation',ant:'',eg:'Big Ben is a symbol of England.'},
+  {w:'heritage',ph:'/ˈher.ɪ.tɪdʒ/',cat:'places',type:'n',mean:'di sản',syn:'legacy, tradition',ant:'',eg:'UNESCO World Heritage'},
+  {w:'journey',ph:'/ˈdʒɜː.ni/',cat:'places',type:'n',mean:'hành trình',syn:'trip, travel, voyage',ant:'',eg:'a long train journey'},
+  {w:'popular',ph:'/ˈpɒp.jʊ.lər/',cat:'places',type:'adj',mean:'phổ biến, nổi tiếng',syn:'well-known, famous, common',ant:'unpopular, unknown',eg:'the most popular tourist spot'},
+  {w:'peaceful',ph:'/ˈpiːs.fəl/',cat:'places',type:'adj',mean:'yên bình',syn:'quiet, calm, tranquil',ant:'noisy, chaotic, busy',eg:'a peaceful city'},
+  {w:'lovely',ph:'/ˈlʌv.li/',cat:'places',type:'adj',mean:'tuyệt vời, đáng yêu',syn:'wonderful, beautiful, pleasant',ant:'terrible, awful, ugly',eg:'a lovely day in Da Lat'},
+  {w:'noisy',ph:'/ˈnɔɪ.zi/',cat:'places',type:'adj',mean:'ồn ào',syn:'loud, rowdy',ant:'quiet, peaceful, silent',eg:'noisy streets throughout the night'},
+  {w:'dangerous',ph:'/ˈdeɪn.dʒər.əs/',cat:'places',type:'adj',mean:'nguy hiểm',syn:'unsafe, risky, hazardous',ant:'safe, secure',eg:"It's dangerous to walk at night."},
+  {w:'robot',ph:'/ˈrəʊ.bɒt/',cat:'future',type:'n',mean:'người máy',syn:'machine, android',ant:'',eg:'Robots will do all our chores.'},
+  {w:'appliance',ph:'/əˈplaɪ.əns/',cat:'future',type:'n',mean:'thiết bị gia dụng',syn:'device, equipment, gadget',ant:'',eg:'smart home appliances'},
+  {w:'automatic',ph:'/ˌɔː.təˈmæt.ɪk/',cat:'future',type:'adj',mean:'tự động',syn:'mechanical, self-operating',ant:'manual, hand-operated',eg:'an automatic dishwasher'},
+  {w:'replace',ph:'/rɪˈpleɪs/',cat:'future',type:'v',mean:'thay thế',syn:'substitute, take over',ant:'keep, retain',eg:'Robots will replace many workers.'},
+  {w:'comfortable',ph:'/ˈkʌmf.tə.bəl/',cat:'future',type:'adj',mean:'thoải mái',syn:'cosy, pleasant, relaxing',ant:'uncomfortable, uneasy',eg:'a comfortable home'},
+  {w:'reduce',ph:'/rɪˈdjuːs/',cat:'env',type:'v',mean:'giảm thiểu',syn:'decrease, cut down, lessen',ant:'increase, raise',eg:'reduce plastic use'},
+  {w:'reuse',ph:'/ˌriːˈjuːz/',cat:'env',type:'v',mean:'tái sử dụng',syn:'use again, recycle (loosely)',ant:'waste, discard',eg:'reuse shopping bags'},
+  {w:'recycle',ph:'/ˌriːˈsaɪ.kəl/',cat:'env',type:'v',mean:'tái chế',syn:'reprocess, convert',ant:'throw away, waste',eg:'recycle cans and bottles'},
+  {w:'polluted',ph:'/pəˈluː.tɪd/',cat:'env',type:'adj',mean:'bị ô nhiễm',syn:'contaminated, dirty',ant:'clean, pure, fresh',eg:'polluted water kills fish'},
+  {w:'charity',ph:'/ˈtʃær.ɪ.ti/',cat:'env',type:'n',mean:'từ thiện',syn:'donation, philanthropy',ant:'',eg:'donate money to charity'},
+  {w:'rubbish',ph:'/ˈrʌb.ɪʃ/',cat:'env',type:'n',mean:'rác thải',syn:'garbage, trash, waste',ant:'',eg:"Don't throw rubbish in the river."},
+];
+
+function buildGloss(unit){
+  var data=unit==='all'?glossD:glossD.filter(x=>x.cat===unit);
+  var html='';
+  data.forEach(function(d){
+    html+='<div class="vg-card">'+
+    '<div class="vg-word">'+d.w+'</div>'+
+    '<div class="vg-ph">'+d.ph+' &nbsp;<span class="tag '+(d.type==='n'?'tn':d.type==='v'?'tv':'ta')+'">'+d.type+'</span></div>'+
+    '<div class="vg-mean">'+d.mean+'</div>'+
+    '<div class="vg-row">'+
+    (d.syn?'<span style="font-size:11px;color:var(--muted)">≈</span> '+d.syn.split(',').map(s=>'<span class="vg-syn">'+s.trim()+'</span>').join(''):'')+ 
+    (d.ant?'<span style="font-size:11px;color:var(--muted)">≠</span> '+d.ant.split(',').map(s=>'<span class="vg-ant">'+s.trim()+'</span>').join(''):'')+ 
+    '</div>'+
+    '<div class="vg-eg">e.g. '+d.eg+'</div></div>';
+  });
+  document.getElementById('gloss-grid').innerHTML=html;
+}
+
+// ── FILL DATA ──
+var fillD=[
+  {q:"My father _______ (watch) News in 60 Seconds every evening.",a:"watches",h:"Thói quen + he → watches"},
+  {q:"Someone _______ (knock) at the door right now.",a:"is knocking",h:"right now → HTTD"},
+  {q:"We _______ (fly) to Washington tomorrow afternoon.",a:"are flying / will fly",h:"Kế hoạch → be going to / will"},
+  {q:"If it _______ (rain), I will stay at home.",a:"rains",h:"Mệnh đề IF → HTĐ"},
+  {q:"If we _______ (not/stop) using plastic, the environment will get worse.",a:"don't stop",h:"IF + don't/doesn't + V"},
+  {q:"The game _______ (start) if you put a coin in the slot.",a:"starts",h:"Sự thật/quy luật → HTĐ, it → +s"},
+  {q:"Ba is in his room. He _______ (play) the guitar.",a:"is playing",h:"Đang xảy ra → HTTD"},
+  {q:"She hopes that she _______ (have) a new smartphone soon.",a:"will have",h:"Hy vọng tương lai → will have"},
+  {q:"Unless he _______ (run), he won't catch the train.",a:"runs",h:"Unless = if not; he → runs"},
+  {q:"He usually _______ (not/go) camping in summer.",a:"doesn't go",h:"usually + phủ định → doesn't + V"},
+  {q:"_______ (the sun/rise) in the East?",a:"Does the sun rise",h:"HTĐ câu hỏi Yes/No: Does + it + V?"},
+  {q:"You must _______ (not/talk) in the class.",a:"not talk",h:"must not + V nguyên thể"},
+  {q:"If she _______ (earn) a lot of money, she will fly to New York.",a:"earns",h:"IF + HTĐ, she → earns"},
+  {q:"I _______ (not/play) basketball because I am not tall enough.",a:"don't play",h:"Phủ định HTĐ: don't play"},
+  {q:"David will leave if the weather _______ (be) fine.",a:"is",h:"IF + HTĐ: is (không dùng will)"},
+  {q:"Jim loves animals, so he likes _______ (watch) the Animal programme.",a:"watching",h:"like + V-ing → watching"},
+  {q:"You should _______ (wash) your own clothes.",a:"wash",h:"should + V nguyên thể"},
+  {q:"Next month is her birthday. She _______ (invite) some friends.",a:"is going to invite",h:"Kế hoạch → be going to"},
+  {q:"If you _______ (not/go) away, I will call the police.",a:"don't go",h:"IF + phủ định HTĐ"},
+  {q:"People _______ (live) on Mars someday.",a:"will live",h:"Dự đoán tương lai → will live"}
+];
+// ── REWRITE DATA ──
+var rwD=[
+  {q:"You should work hard, or you won't pass the exam.",c:"If you...",a:"If you work hard, you will pass the exam."},
+  {q:"I think it'll snow tomorrow. I will go skiing.",c:"If it snows...",a:"If it snows tomorrow, I will go skiing."},
+  {q:"Unless he runs, he won't catch the train.",c:"If he doesn't...",a:"If he doesn't run, he won't catch the train."},
+  {q:"I am very busy today. I can't go to the cinema with you.",c:"I am very busy today so...",a:"I am very busy today so I can't go to the cinema with you."},
+  {q:"My house is bigger than your house.",c:"Your house...",a:"Your house is smaller than my house."},
+  {q:"There will be a robot to clean my house.",c:"I will have...",a:"I will have a robot to help clean my house."},
+  {q:"If it is sunny tomorrow, I might walk to school.",c:"If it is sunny, I might go...",a:"If it is sunny tomorrow, I might go to school on foot."},
+  {q:"These boys are very naughty.",c:"What...",a:"What naughty boys!"},
+  {q:"It is a boring story.",c:"What...",a:"What a boring story!"},
+  {q:"He should leave soon, or he will miss the bus.",c:"If he doesn't...",a:"If he doesn't leave soon, he will miss the bus."},
+  {q:"My sister's family will have a baby girl next year.",c:"There will...",a:"There will be a baby girl in my sister's family next year."},
+  {q:"Playing volleyball is interesting.",c:"It is interesting...",a:"It is interesting to play volleyball."},
+  {q:"I am more interested in football than table tennis.",c:"Football is more...",a:"Football is more interesting to me than table tennis."},
+  {q:"Hoi An is famous for its old houses and traditional crafts.",c:"Hoi An's old houses...",a:"Hoi An's old houses and traditional crafts are famous."},
+  {q:"Temple of Literature is one of Ha Noi's most famous landmarks.",c:"Temple of Literature / Ha Noi...",a:"Temple of Literature is one of Ha Noi's most famous landmarks."},
+  {q:"Although they played very well, they couldn't win.",c:"They couldn't win...",a:"They couldn't win although they played very well."},
+  {q:"Da Nang attracts lots of tourists because of its beauty.",c:"Da Nang / beauty / attract...",a:"Da Nang attracts lots of tourists because of its beauty."},
+  {q:"Sue and her friends are doing yoga in the gym now.",c:"Sue and her friends / do / yoga / gym / now",a:"Sue and her friends are doing yoga in the gym now."},
+  {q:"My brother's favorite sport is volleyball.",c:"My brother / favorite...",a:"My brother's favorite sport is volleyball."},
+  {q:"If you turn off the computer, you'll save electricity.",c:"If you don't use the computer...",a:"If you turn off the computer when you don't use it, you'll save electricity."}
+];
+// ── ERROR DATA ──
+var errD=[
+  {q:"She <u>might goes</u> to the party tonight.",fix:"might go",ex:"Sau modal → V nguyên thể, không -s"},
+  {q:"If it <u>will rain</u> tomorrow, I will stay home.",fix:"rains",ex:"IF → Hiện tại đơn, không will"},
+  {q:"This pen is <u>my</u>. Yours is there.",fix:"mine",ex:"Đứng một mình → đại từ SH: mine"},
+  {q:"He has a cat. <u>It's</u> tail is very long.",fix:"Its",ex:"its = của nó; it's = it is"},
+  {q:"They always <u>is making</u> noise in class.",fix:"make",ex:"always → HTĐ; they → make"},
+  {q:"You must <u>to wear</u> your uniform.",fix:"wear",ex:"must + V nguyên thể (không 'to')"},
+  {q:"She <u>didn't understood</u> what the teacher said.",fix:"didn't understand",ex:"didn't + V gốc (understand)"},
+  {q:"Mary has <u>hers</u> car, and Peter has <u>him</u> car.",fix:"her car / his car",ex:"Trước DT → tính từ SH: her, his"},
+  {q:"A trip to Mars sounds amazing, <u>so</u> I would not like to live there!",fix:"but",ex:"Tương phản: tuyệt nhưng không muốn sống → but"},
+  {q:"Ba is in his room. He <u>plays</u> the guitar now.",fix:"is playing",ex:"now → HTTD: is playing"},
+  {q:"There will <u>has</u> a baby girl in the family next year.",fix:"be",ex:"There will BE (không will has)"},
+  {q:"Robots <u>will replace to</u> many workers in the future.",fix:"will replace",ex:"will + V nguyên thể, không 'to'"},
+  {q:"If she <u>will earn</u> a lot of money, she will fly to New York.",fix:"earns",ex:"IF → HTĐ: earns"},
+  {q:"I <u>am not playing</u> basketball because I am not tall enough.",fix:"don't play",ex:"Sự thật/khả năng → HTĐ"},
+  {q:"I like <u>watch</u> documentaries because they are informative.",fix:"watching",ex:"like + V-ing → watching"}
+];
+// ── 5 EXAMS ──
+var EXAMS=[
+// ─── ĐỀ 1 ───
+[
+  {q:"1. Chọn từ phát âm KHÁC: A. Thai<u>l</u>and  B. <u>th</u>ank  C. six<u>th</u>  D. <u>th</u>ough",opts:["Thailand","thank","sixth","though"],ans:3,ex:"though /ð/ – còn lại /θ/"},
+  {q:"2. Chọn từ phát âm KHÁC: A. pent<u>h</u>ouse  B. base<u>m</u>ent  C. tele<u>v</u>ision  D. <u>e</u>nergy",opts:["penthouse","basement","television","energy"],ans:0,ex:"penthouse có âm /h/ – còn lại âm đầu khác"},
+  {q:"3. Trọng âm KHÁC: A. cartoon  B. funny  C. little  D. channel",opts:["cartoon","funny","little","channel"],ans:0,ex:"cartoon nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"4. Trọng âm KHÁC: A. leadership  B. animated  C. comedy  D. invader",opts:["leadership","animated","comedy","invader"],ans:3,ex:"invader nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"5. Disney Channel is one of the most _____ channels _____ children.",opts:["good – for","exciting – of","popular – in","popular – for"],ans:3,ex:"popular for children"},
+  {q:"6. I like watching science channels because I can _____ a lot of interesting things.",opts:["discover","test","instruct","compete"],ans:0,ex:"discover = khám phá"},
+  {q:"7. I _____ what the teacher _____ in the last lesson.",opts:["didn't understand / said","didn't understood / said","understand / say","understood / say"],ans:0,ex:"didn't + V gốc; said = quá khứ của say"},
+  {q:"8. Manchester is famous _____ its football teams.",opts:["in","with","for","as"],ans:2,ex:"famous for = nổi tiếng về"},
+  {q:"9. She hopes that she _____ a new smartphone in the near future.",opts:["has","is having","will have","is going to have"],ans:2,ex:"will have (tương lai hy vọng)"},
+  {q:"10. \"What do you think about the role of robots?\" – \"_____\"",opts:["I like robots, too.","It will support people to discover the universe.","Especially, robots can play with children.","I expect I will buy a robot when I have money."],ans:3,ex:"Trả lời câu hỏi về vai trò → đưa ra ý kiến cá nhân"},
+  {q:"11. Thousands of people donated money to those in _____.",opts:["length","need","order","space"],ans:1,ex:"in need = trong hoàn cảnh khó khăn"},
+  {q:"12. \"How about buying a modern robot for our house?\" – \"_____\"",opts:["That's good","That's right","Straight away","Certainly"],ans:0,ex:"That's good = Ý hay đó / đồng ý"},
+  {q:"13. (Robot Challenge) Open to all students _____ Grades 6 to 9.",opts:["in","for","between","from"],ans:3,ex:"from ... to = từ ... đến"},
+  {q:"14. (Robot Challenge) It _____ complete a simple task.",opts:["can","had","did","should"],ans:3,ex:"should = cần/nên theo yêu cầu"},
+  {q:"15. (Robot Challenge) The competition will be held in _____ school gym.",opts:["an","a","some","the"],ans:3,ex:"the = xác định (ngôi trường của chúng ta)"},
+  {q:"16. (Robot Challenge) _____ your creativity and have fun!",opts:["Show","Take","Keep","Give"],ans:0,ex:"Show creativity = Thể hiện sự sáng tạo"},
+  {q:"17. Sắp xếp: (a) I can relax and have fun. (b) For me TV is the best source of entertainment. (c) My favorite program is \"How I met your mother\". (d) I like it because it is funny.",opts:["a-b-c-d","b-a-c-d","b-a-d-c","b-c-a-d"],ans:1,ex:"Bắt đầu bằng chủ đề chung (b), sau đó chi tiết (a, c, d)"},
+  {q:"18. Câu nào phù hợp kết thúc đoạn văn (câu 17)?",opts:["TV is indeed very important for me.","My parents often restrict my TV viewing.","My TV at home is quite expensive.","Some famous actors on TV appeal to audiences."],ans:0,ex:"Kết luận khái quát nhất"},
+  {q:"19. (London) Walk around and see famous _____ like Big Ben and Westminster Abbey.",opts:["sights","landscapes","landmarks","facts"],ans:2,ex:"landmarks = địa danh nổi tiếng"},
+  {q:"20. (London) Go to Buckingham Palace and _____ the famous Changing of the Guard ceremony.",opts:["notice","see","realize","take"],ans:1,ex:"see the ceremony = xem nghi lễ"},
+  {q:"21. (London) Don't miss London's art galleries – _____ are free to get into!",opts:["lots","much","more","most"],ans:0,ex:"lots = nhiều (đứng một mình thay thế danh từ)"},
+  {q:"22. (London) Oxford Street is Europe's _____ high street.",opts:["busy","busier","busiest","the busiest"],ans:2,ex:"the busiest = nhộn nhịp nhất"},
+  {q:"23. (London) You can try food from just about _____ country in the world.",opts:["every","all","one","many"],ans:0,ex:"every country = mỗi quốc gia"},
+  {q:"24. (London) _____ are also the famous red double-decker buses.",opts:["They","There","These","Those"],ans:1,ex:"There are = có (giới thiệu thứ mới)"},
+  {q:"25. ĐỒNG NGHĨA – \"How wonderful holiday they have!\"",opts:["What an wonderful holiday!","What a wonderful holiday they have!","What is a wonderful holiday!","What do they have a wonderful holiday!"],ans:1,ex:"What a/an + adj + N → What a wonderful holiday!"},
+  {q:"26. ĐỒNG NGHĨA – \"Let's go camping in Suoi Mo.\"",opts:["Why did we go camping?","Why don't we go camping in Suoi Mo?","What did we go camping?","Do you go camping in Suoi Mo?"],ans:1,ex:"Let's = Why don't we...? = đề nghị"},
+  {q:"27. Từ GỢI Ý: Da Nang / attract / lots / tourists / its beauty.",opts:["Da Nang attracts lots of tourists because its beauty.","Da Nang attracts lots of tourists but its beauty.","Da Nang attracts lots of tourists because of its beauty.","Da Nang attract lots of tourists because its beauty."],ans:2,ex:"because of + danh từ (its beauty)"},
+  {q:"28. Từ GỢI Ý: My mother / prepare / food / my birthday party / next week.",opts:["My mother is preparing food for my birthday party next week.","My mother will prepare food for my birthday party next week.","My mother prepared food for my birthday party next week.","My mother would prepare food for my birthday party next week."],ans:0,ex:"Kế hoạch đã có → is preparing (present continuous for future)"},
+  {q:"29. (Sign: 📵 NO MOBILE PHONES) What does the sign mean?",opts:["You can make noise here.","You can't use the phone here.","This area is for calling.","You can use a desk phone here."],ans:1,ex:"NO MOBILE PHONES → can't use phone"},
+  {q:"30. (Sign: 🚪 EMERGENCY EXIT ONLY) What does the sign mean?",opts:["You can use this door anytime.","This door is only for emergencies.","Everyone should use this door.","The door is locked."],ans:1,ex:"Emergency exit only = chỉ dùng khi khẩn cấp"},
+  {q:"31. (Robots passage) Main idea?",opts:["Robots are dangerous.","Robots are becoming useful in our daily lives.","Only Japan and the US use robots.","Robots can only be used in factories."],ans:1,ex:"Robots are becoming useful in our lives."},
+  {q:"32. CLOSEST – \"intelligent\" in the passage.",opts:["Smart","Weak","Useless","Boring"],ans:0,ex:"intelligent ≈ smart = thông minh"},
+  {q:"33. OPPOSITE – \"powerful\" in the passage.",opts:["Strong","Intelligent","Weak","Useful"],ans:2,ex:"powerful ↔ weak = mạnh ↔ yếu"},
+  {q:"34. NOT TRUE – Robots passage.",opts:["Robots can work 24h without tiring.","Some people fear robots will be too powerful.","All robots can think and act on their own.","Scientists will design more intelligent robots."],ans:2,ex:"Robots cannot think alone – they need computers to control them."},
+  {q:"35. How are robots used in the US?",opts:["As security guards.","To build cars.","To teach students.","To cook food."],ans:0,ex:"As security guards in important places."},
+  {q:"36. Why do some people dislike robots?",opts:["Too expensive.","They think robots will become too powerful.","Cannot work long hours.","Only used in Japan."],ans:1,ex:"Some people fear robots will become too powerful."},
+  {q:"37. (Basketball text) \"(37) _____ So long as you have shoes and a ball, you can play.\"",opts:["But you can play without them","And there is no goalkeeper","Basketball is a pretty cheap sport to play","Teams switch directions after each quarter"],ans:2,ex:"Câu mở đầu đoạn: Basketball is cheap to play"},
+  {q:"38. (Basketball) \"you can have expensive shoes if you want, (38) _____\"",opts:["but you can play without them","and there is no goalkeeper","Basketball is a cheap sport","Teams switch directions"],ans:0,ex:"Tương phản: có thể có đồ xịn nhưng không cần → but you can play without them"},
+  {q:"39. (Basketball) \"all players can play points, (39) _____\"",opts:["but you can play without them","and there is NO goalkeeper","Basketball is cheap","Teams switch directions"],ans:1,ex:"Đặc điểm của basketball: no goalkeeper"},
+  {q:"40. (Basketball) \"(40) _____\"",opts:["but you can play without them","and there is no goalkeeper","Basketball is cheap","Teams switch directions after each quarter"],ans:3,ex:"Teams switch directions after each quarter = hết mỗi hiệp đổi chiều"},
+],
+// ─── ĐỀ 2 ───
+[
+  {q:"1. Chọn từ phát âm KHÁC: A. <u>ear</u>th  B. <u>th</u>ank  C. fea<u>th</u>er  D. <u>th</u>eater",opts:["earth","thank","feather","theater"],ans:1,ex:"thank /θ/ – earth/feather/theater có /ð/ hoặc âm khác"},
+  {q:"2. Chọn từ phát âm KHÁC: A. <u>sp</u>ecial  B. <u>sk</u>yscraper  C. <u>c</u>astle  D. <u>au</u>tomatic",opts:["special","skyscraper","castle","automatic"],ans:0,ex:"special /ˈspeʃ.əl/ – âm /sp/ khác nhóm /sk/"},
+  {q:"3. Trọng âm KHÁC: A. series  B. cartoon  C. country  D. nation",opts:["series","cartoon","country","nation"],ans:1,ex:"cartoon nhấn âm 2; series/country/nation nhấn âm 1"},
+  {q:"4. Trọng âm KHÁC: A. recycle  B. recognize  C. national  D. marathon",opts:["recycle","recognize","national","marathon"],ans:0,ex:"recycle nhấn âm 2; recognize/national/marathon nhấn âm 1"},
+  {q:"5. It's difficult for me to decide _____ to watch between two programs.",opts:["on","in","at","from"],ans:0,ex:"decide on = quyết định về"},
+  {q:"6. When _____ she _____ the report?",opts:["do/finish","did/finished","did/finish","didn't/finished"],ans:2,ex:"did + V nguyên thể (không finish-ed)"},
+  {q:"7. Dragon is considered as one of the most popular _____ with a lot of power and magic.",opts:["Architectures","structures","creatures","literature"],ans:2,ex:"creatures = sinh vật (huyền thoại)"},
+  {q:"8. Gustave Eiffel was well-known for _____ the Eiffel Tower.",opts:["design","designing","to design","designed"],ans:1,ex:"well-known for + V-ing → designing"},
+  {q:"9. _____ cat is adorable. _____ is adorable too.",opts:["Your – My","Mine – You","Your – Mine","Yours – Mine"],ans:2,ex:"Your + cat (trước danh từ); Mine đứng một mình"},
+  {q:"10. John isn't in class. I think he _____ sick.",opts:["might","might be","will","will be"],ans:1,ex:"Đoán + adj sick → might be"},
+  {q:"11. They'd like to buy a _____ robot to help do housework.",opts:["industry","wireless","technology","hi-tech"],ans:3,ex:"hi-tech robot = robot công nghệ cao"},
+  {q:"12. \"What houses do you want in the future?\" – \"_____\"",opts:["I can't say anything.","You're welcome. I like a houseboat.","I will live in a peaceful country.","I hope it will be a large house with modern appliances."],ans:3,ex:"Trả lời đúng câu hỏi về nhà tương lai"},
+  {q:"13. (Recycling Program) Recycling bins will be placed _____ the schoolyard.",opts:["at","in","around","on"],ans:2,ex:"around = khắp nơi trong sân trường"},
+  {q:"14. (Recycling) Do not mix different types of _____.",opts:["garbage","materials","waste","paper"],ans:1,ex:"materials = nguyên vật liệu (recyclable materials)"},
+  {q:"15. (Recycling) _____ your classmates to recycle correctly.",opts:["Invite","Remind","Say","Speak"],ans:1,ex:"Remind = nhắc nhở"},
+  {q:"16. (Recycling) Follow _____ school's recycling guidelines.",opts:["the","a","an","some"],ans:0,ex:"the = đã xác định (của trường chúng ta)"},
+  {q:"17. Sắp xếp về Sports Day: (a) My last Sports Day was on Sep 8. (b) Moreover, parents were invited. (c) The children used balls and skipping-ropes. (d) On that day, the school was beautifully decorated.",opts:["a-b-c-d","a-c-d-b","a-d-c-b","a-b-d-c"],ans:3,ex:"a (giới thiệu), b (thêm thông tin), d (mô tả không gian), c (hoạt động)"},
+  {q:"18. Câu kết thúc hợp nhất cho đoạn Sports Day?",opts:["Though we were very tired, we enjoyed ourselves very much.","Though it was a beautiful day, we were tired.","Parents drove them back home.","Watching children brought fun for parents."],ans:0,ex:"Kết luận tích cực phù hợp nhất"},
+  {q:"19. (Tokyo) The city is filled _____ factories, office buildings, banks...",opts:["with","so","in","of"],ans:0,ex:"filled with = đầy ắp"},
+  {q:"20. (Tokyo) Tokyo is a _____ for Japanese art.",opts:["house","city","center","capital"],ans:2,ex:"center for art = trung tâm nghệ thuật"},
+  {q:"21. (Tokyo) The city is _____ an important seaport.",opts:["and","also","but","so"],ans:1,ex:"also = cũng (thêm thông tin)"},
+  {q:"22. (Tokyo) Most Japanese companies have _____ main offices in Tokyo.",opts:["its","their","theirs","some"],ans:1,ex:"companies (they) → their"},
+  {q:"23. (Tokyo) This is the place _____ the Emperor of Japan lives.",opts:["what","where","which","for"],ans:1,ex:"where = nơi mà (relative clause cho place)"},
+  {q:"24. (Tokyo) Tokyo is one of the world's biggest and most crowded _____.",opts:["city","a city","cities","the cities"],ans:2,ex:"one of the + plural noun → cities"},
+  {q:"25. ĐỒNG NGHĨA: \"My sister can swim well. She can't play badminton.\"",opts:["She can swim well so she can't play.","She can swim well but she can't play badminton.","She can both swim and can't play.","She can swim and play badminton."],ans:1,ex:"Tương phản: can swim BUT can't play → but"},
+  {q:"26. ĐỒNG NGHĨA: \"Mai didn't understand. She couldn't do the homework.\"",opts:["didn't understand but couldn't do","didn't understand because couldn't","didn't understand so couldn't do","didn't understand but couldn't"],ans:2,ex:"Nguyên nhân-kết quả → so"},
+  {q:"27. Từ GỢI Ý: Temple of Literature / one / Ha Noi's / famous / landmarks.",opts:["Temple of Literature is one of Ha Noi's most famous landmarks.","Temple of Literature is one Ha Noi's most famous landmarks.","Temple of Literature is one in Ha Noi's most famous landmarks.","Temple of Literature one is Ha Noi's most famous landmark."],ans:0,ex:"one of + N số nhiều: one of Ha Noi's most famous landmarks"},
+  {q:"28. Từ GỢI Ý: Hoi An / famous / old houses and buildings / traditional crafts.",opts:["Hoi An is famous old houses and buildings and traditional crafts.","Hoi An is famous for houses and buildings and traditional crafts.","Hoi An is famous of old houses and buildings and traditional crafts.","Hoi An is famous for old houses and buildings and traditional crafts."],ans:3,ex:"famous for = nổi tiếng về"},
+  {q:"29. (Sign: SWIMMING POOL – Free for children under 5) What does it say?",opts:["From Thursday, people can swim.","Children under 5 do not need to pay.","Only children under 5 can swim.","Free tickets for everyone."],ans:1,ex:"Children under 5 = miễn phí"},
+  {q:"30. (Swimming sign) What does the notice say?",opts:["You can't swim here.","You can go swimming here.","You can't swim alone.","You can go fishing here."],ans:1,ex:"A swimming pool sign means you CAN swim here"},
+  {q:"31. (Dog basketball) Main idea?",opts:["Dogs can learn basketball through training.","Some dogs are born knowing basketball.","Only big dogs can learn tricks.","Teaching dogs basketball is impossible."],ans:0,ex:"The passage describes how to train a dog to play basketball."},
+  {q:"32. CLOSEST – \"fetch\" in dog basketball passage.",opts:["Kick","Chase","Bring back","Hide"],ans:2,ex:"fetch ≈ bring back = lấy và mang về"},
+  {q:"33. OPPOSITE – \"reward\" in the dog training passage.",opts:["Punish","Train","Encourage","Teach"],ans:0,ex:"reward ↔ punish = thưởng ↔ phạt"},
+  {q:"34. NOT TRUE – Dog basketball passage.",opts:["Dogs should be rewarded when correct.","The hoop is raised gradually.","All dogs can learn to play basketball.","Training starts with a box before the hoop."],ans:2,ex:"NOT all dogs – \"If your dog can't fetch, stop now.\""},
+  {q:"35. At the start of training, where should the ball be dropped?",opts:["Into the hoop.","Into a box or container.","Onto the ground.","Into the trainer's hands."],ans:1,ex:"Start with a box or container, then move to hoop."},
+  {q:"36. Why keep the hoop low at first?",opts:["So the dog doesn't get scared.","So the dog can easily learn to drop the ball.","Because small dogs can't jump.","Because dogs don't like high places."],ans:1,ex:"Keep hoop low → dog can learn the movement easily first."},
+  {q:"37. (Wildlife passage) \"Many animals could easily become extinct if (37) _____\"",opts:["we do not make an effort to protect them","the place where they live","Some birds are caught as pets","The most successful species will survive"],ans:0,ex:"if we do not protect them → they become extinct"},
+  {q:"38. (Wildlife) \"(38) _____. For many animals, the problem is their habitat is disappearing.\"",opts:["we do not make an effort","the place where they live","Some birds, such as parrots, are caught and sold as pets.","The most successful species"],ans:2,ex:"Ví dụ trước khi nói về habitat → Some birds are caught as pets."},
+  {q:"39. (Wildlife) \"the problem is that their habitat – (39) _____ – is disappearing.\"",opts:["we do not protect them","the place where they live","Some birds are caught as pets","The most successful"],ans:1,ex:"habitat = the place where they live = nơi chúng sống"},
+  {q:"40. (Wildlife) \"(40) _____ – human beings – will soon be the only ones left\"",opts:["we do not protect them","the place where they live","Some birds are caught","The most successful species"],ans:3,ex:"The most successful species = human beings → ironic ending"},
+],
+// ─── ĐỀ 3 ───
+[
+  {q:"1. Chọn từ phát âm KHÁC: A. noodle<u>s</u>  B. shoulder<u>s</u>  C. packet<u>s</u>  D. tomatoe<u>s</u>",opts:["noodles","shoulders","packets","tomatoes"],ans:2,ex:"packets /s/ – noodles/shoulders/tomatoes = /z/"},
+  {q:"2. Chọn từ phát âm KHÁC: A. <u>ir</u>on  B. <u>r</u>ock  C. <u>r</u>ight  D. <u>r</u>ing",opts:["iron","rock","right","ring"],ans:0,ex:"iron /aɪən/ – âm ir đặc biệt; còn lại /r/ thông thường"},
+  {q:"3. Trọng âm KHÁC: A. shopping  B. building  C. tower  D. result",opts:["shopping","building","tower","result"],ans:3,ex:"result nhấn âm 2; còn lại nhấn âm 1"},
+  {q:"4. Trọng âm KHÁC: A. pollution  B. continent  C. Africa  D. musical",opts:["pollution","continent","Africa","musical"],ans:0,ex:"pollution nhấn âm 2; continent/Africa/musical nhấn âm 1"},
+  {q:"5. _____ is the most expensive city in the world? – I think it's Tokyo.",opts:["What","Where","When","How"],ans:0,ex:"Hỏi danh từ (thành phố) → What"},
+  {q:"6. He started his _____ when he was 20 years old.",opts:["congratulation","athlete","achievement","career"],ans:3,ex:"career = sự nghiệp"},
+  {q:"7. Oxford University was built _____ the 12th century.",opts:["in","of","at","on"],ans:0,ex:"built in + thế kỷ"},
+  {q:"8. We are engineers. _____ names are Peter and Jim.",opts:["Our","We","Their","His"],ans:0,ex:"We engineers → Our names"},
+  {q:"9. Life is not so easy for _____ unemployed.",opts:["the","a","an","X"],ans:0,ex:"the + adj = những người ... (the unemployed = người thất nghiệp)"},
+  {q:"10. The deep oceans contain some of the _____ of all living creatures.",opts:["strange","strangest","as strange as","stranger"],ans:1,ex:"some of the + superlative → strangest"},
+  {q:"11. Waiter: \"Are you ready to order?\" – Mr. John: \"_____\"",opts:["Thanks, I've had enough.","Ok, here is my bill.","Yes, I'd like a salad and some chicken.","Sure, it's delicious."],ans:2,ex:"Ordering at a restaurant: I'd like..."},
+  {q:"12. Playing volleyball is interesting.",opts:["Playing volleyball interesting.","Play volleyball is interesting.","Playing volleyball is interesting.","Play volleyball are interesting."],ans:2,ex:"Gerund (Playing) + is = correct structure"},
+  {q:"13. (Swimming pool) No _____ into the pool.",opts:["in","on","into","at"],ans:2,ex:"No eating or drinking into the pool → at the pool"},
+  {q:"14. (Swimming pool) Use steps _____ into the pool.",opts:["going","to go","go","to going"],ans:1,ex:"Use steps to go = dùng bậc thang để vào"},
+  {q:"15. (Swimming pool) Children should be with _____ adult.",opts:["the","X","an","a"],ans:3,ex:"a = một người lớn (countable, vowel → an nhưng \"an\" = before vowel; \"a\" before consonant \"a\" in \"adult\" = vowel → an)"},
+  {q:"16. (Swimming pool) _____ the lifeguard.",opts:["Follow","Adapt","Ignore","Watch"],ans:0,ex:"Follow the lifeguard = tuân theo hướng dẫn của nhân viên cứu hộ"},
+  {q:"17. Sắp xếp về Cave diving: (a) Divers climb down into caves with water. (b) Cave diving is very dangerous. (c) They dive and swim through caves. (d) The caves are dark and divers wear lights.",opts:["b-a-c-d","b-a-d-c","a-c-b-d","a-c-d-b"],ans:0,ex:"b (chủ đề: nguy hiểm), a (mô tả), c (hành động), d (điều kiện)"},
+  {q:"18. Câu kết thúc hợp nhất cho đoạn Cave diving?",opts:["Sometimes the light breaks, so they can't get out easily.","The divers must be strong.","First, cave divers need training.","Cave diving is becoming popular."],ans:0,ex:"Kết luận về nguy hiểm: đèn hỏng → không thoát ra được"},
+  {q:"19. (Smart home) Are you tired _____ the color of your walls?",opts:["with","of","in","by"],ans:1,ex:"tired of = chán với"},
+  {q:"20. (Smart home) You won't have to _____ them.",opts:["build","cover","pull","repaint"],ans:3,ex:"repaint = sơn lại"},
+  {q:"21. (Smart home) A computer network will link the walls with _____ else in your house.",opts:["thing","everything","anything","nothing"],ans:2,ex:"anything else = bất cứ thứ gì khác"},
+  {q:"22. (Smart home) This computer brain will also adapt to your _____.",opts:["preferring","preferable","preferably","preferences"],ans:3,ex:"adapt to your preferences = thích nghi theo sở thích"},
+  {q:"23. (Smart home) It will set the heat to your _____ temperature.",opts:["favorite","terrible","high","clearly"],ans:0,ex:"favorite temperature = nhiệt độ yêu thích"},
+  {q:"24. (Smart home) It will darken the windows and lighten them when it's _____ to wake up.",opts:["occasion","way","time","order"],ans:2,ex:"time to wake up = đến lúc thức dậy"},
+  {q:"25. ĐỒNG NGHĨA: \"It is a boring story.\"",opts:["What a boring story!","What is the story about?","What do they tell about it?","What is a boring story!"],ans:0,ex:"What a + adj + N = What a boring story!"},
+  {q:"26. ĐỒNG NGHĨA: \"He should leave soon, or he'll miss the bus.\"",opts:["If he doesn't leave soon, he will miss the bus.","If he leaves soon, he will miss the bus.","If he left soon, he would miss the bus.","Unless he leaves, he won't miss the bus."],ans:0,ex:"should leave OR miss → If doesn't leave → will miss"},
+  {q:"27. Từ GỢI Ý: Play / volleyball / interesting.",opts:["Playing volleyball interesting.","Play volleyball is interesting.","Playing volleyball is interesting.","Play volleyball are interesting."],ans:2,ex:"Gerund subject: Playing volleyball is interesting."},
+  {q:"28. Từ GỢI Ý: I / more / interested / football / than / table tennis.",opts:["I am more interested in football than table tennis.","I do more interested in football than table tennis.","I am more interested at football than table tennis.","I am more interested about football than table tennis."],ans:0,ex:"interested in = hứng thú với"},
+  {q:"29. (Sign: RESTROOM OUT OF ORDER) What does it say?",opts:["The restroom is available.","The restroom is open in the evening.","You have to say sorry to use it.","We can't use the restroom now."],ans:3,ex:"Out of order = hỏng/không dùng được"},
+  {q:"30. (Sign: NO FOOD ALLOWED) What does the notice say?",opts:["Only food is not allowed, drinks are fine.","Do not bring food inside.","Should buy food inside.","No foods are available inside."],ans:1,ex:"No food allowed = không được mang thức ăn vào"},
+  {q:"31. (Eiffel Tower) Main idea?",opts:["The Eiffel Tower is the tallest building.","The Eiffel Tower is a famous landmark with interesting history.","Alexandre Eiffel built many towers worldwide.","The Eiffel Tower was destroyed and rebuilt."],ans:1,ex:"Famous landmark + interesting history = main idea"},
+  {q:"32. CLOSEST – \"enchanting\" in Eiffel Tower passage.",opts:["Ugly","Boring","Beautiful","Common"],ans:2,ex:"enchanting ≈ beautiful = quyến rũ, đẹp"},
+  {q:"33. OPPOSITE – \"energetic\" in Eiffel Tower passage.",opts:["Tired","Excited","Strong","Happy"],ans:0,ex:"energetic ↔ tired = năng động ↔ mệt mỏi"},
+  {q:"34. NOT TRUE – Eiffel Tower passage.",opts:["The tower was built in 1889.","People of France loved it from the beginning.","The tower was built using iron beams.","People can take an elevator to the top."],ans:1,ex:"People did NOT like it at first – they thought it was ugly."},
+  {q:"35. Why did France want to build the Eiffel Tower?",opts:["As a place for people to live.","To celebrate Alexandre Eiffel's birthday.","To be the tallest tower.","To be a special attraction at a fair."],ans:3,ex:"France decided to have a big fair → the tower as a special attraction."},
+  {q:"36. Why is it very windy at the top?",opts:["The tower is tall with no walls.","The tower is in a windy part of France.","The top of the tower moves in the wind.","The wind gets trapped inside."],ans:0,ex:"Built only of iron beams → no walls to block wind."},
+  {q:"37. (TV text) \"There's a lot of good stuff on TV, (37) _____. It's the easiest thing when I'm tired.\"",opts:["and I watch it every night","but I don't watch it much","so I watch it a lot","although I don't have time"],ans:2,ex:"Good stuff → so I watch a lot = logic kết quả"},
+  {q:"38. (TV text) \"I watch documentaries because I like to know what's happening, (38) _____\"",opts:["and I find them relaxing.","but I prefer cartoons.","because they are educational.","although I prefer sport."],ans:0,ex:"Additional reason → and I find them relaxing"},
+  {q:"39. (TV text: Big Brother) \"they get real people together in a house... (39) _____\"",opts:["and cameras watch them","so viewers vote them off","but they can leave anytime","because it is interesting"],ans:0,ex:"cameras watch them behave = nội dung của show"},
+  {q:"40. (TV text) Câu kết thúc hợp nhất?",opts:["TV is bad for your health.","Reality shows are the best type of TV.","There are many different types of programmes for everyone.","Everyone should watch more documentaries."],ans:2,ex:"Kết luận khái quát về sự đa dạng của TV"},
+],
+// ─── ĐỀ 4 ───
+[
+  {q:"1. Chọn từ phát âm KHÁC: A. <u>p</u>ark  B. <u>m</u>arch  C. m<u>a</u>p  D. sh<u>ar</u>k",opts:["park","march","map","shark"],ans:2,ex:"map /æ/ – park/march/shark đều /ɑː/"},
+  {q:"2. Chọn từ phát âm KHÁC: A. yell<u>ow</u>  B. br<u>ow</u>  C. thr<u>ow</u>  D. kn<u>ow</u>",opts:["yellow","brow","throw","know"],ans:1,ex:"brow /aʊ/ – yellow/throw/know đều /əʊ/"},
+  {q:"3. Trọng âm KHÁC: A. yoga  B. music  C. relax  D. hobby",opts:["yoga","music","relax","hobby"],ans:2,ex:"relax nhấn âm 2; yoga/music/hobby nhấn âm 1"},
+  {q:"4. Trọng âm KHÁC: A. historic  B. visitor  C. skyscraper  D. dangerous",opts:["historic","visitor","skyscraper","dangerous"],ans:0,ex:"historic nhấn âm 2 (his-TOR-ic); visitor/skyscraper/dangerous nhấn âm 1"},
+  {q:"5. The TV schedule today is so boring, _____ I decide to go out.",opts:["although","so","because","but"],ans:1,ex:"Kết quả: boring → go out = so"},
+  {q:"6. How can I lose weight? Don't _____ candy.",opts:["eating","to eat","eat","not eat"],ans:2,ex:"Don't + V nguyên thể = mệnh lệnh phủ định"},
+  {q:"7. Have you got _____ pen, or would you like to borrow _____?",opts:["your – mine","you – you","ours – my","yours – mine"],ans:0,ex:"your + pen (tính từ SH); borrow mine (đại từ SH)"},
+  {q:"8. Although I have learnt English for many years, I have never spoken to a _____ speaker.",opts:["culture","place","native","English"],ans:2,ex:"native speaker = người bản ngữ"},
+  {q:"9. When I went to Hoi An, I took numerous photos _____ the residents.",opts:["of","in","on","from"],ans:0,ex:"photos of = chụp ảnh về"},
+  {q:"10. If more people cycle, there will be _____ air pollution.",opts:["less","much","more","little"],ans:0,ex:"Ít ô nhiễm hơn → less (uncountable)"},
+  {q:"11. Did _____ police find _____ person who stole your bicycle?",opts:["a/a","the/the","a/the","the/a"],ans:1,ex:"the police (xác định); the person who stole = người đã xác định"},
+  {q:"12. \"Is it going to rain? Look at the dark clouds!\" – \"_____\"",opts:["Excuse me.","I don't think so.","Yes, maybe.","I'm scared."],ans:2,ex:"\"Yes, maybe\" = Vâng, có lẽ vậy (phù hợp nhất)"},
+  {q:"13. (Hon Gai) Hon Gai – _____ destination in Viet Nam.",opts:["the most beautiful","more beautiful","much beautiful","the beautifulest"],ans:0,ex:"Superlative: the most beautiful (không có \"the beautifulest\")"},
+  {q:"14. (Hon Gai) Hon Gai is famous _____ its clean beaches.",opts:["for","in","of","with"],ans:0,ex:"famous for = nổi tiếng về"},
+  {q:"15. (Hon Gai) It attracts thousands _____ tourists every year.",opts:["in","of","the","a"],ans:1,ex:"thousands of = hàng nghìn (of + noun)"},
+  {q:"16. (Hon Gai) You can never feel _____!",opts:["boring","boredly","bored","funny"],ans:2,ex:"feel + adj → bored (không feel boredly)"},
+  {q:"17. Sắp xếp về smart homes: (a) refrigerators will suggest recipes. (b) Appliances will communicate. (c) stove will tell you when food is cooked. (d) Technology will allow homes to be smart.",opts:["d-a-b-c","d-b-c-a","d-a-c-b","d-c-a-b"],ans:1,ex:"d (chủ đề), b (appliances communicate), c (ví dụ), a (ví dụ cụ thể hơn)"},
+  {q:"18. Câu kết thúc hợp nhất cho đoạn smart home?",opts:["Your life will become more comfortable, and you'll have more time.","You'll be lazy because robots do everything.","Some intelligent machines can harm humans.","Smart appliances will cost you much."],ans:0,ex:"Kết luận tích cực: comfortable life + more free time"},
+  {q:"19. (Garbage) Garbage is a _____ problem in the US.",opts:["difficulty","serious","pleased","dangerously"],ans:1,ex:"a serious problem = vấn đề nghiêm trọng (adj + noun)"},
+  {q:"20. (Garbage) A lot of garbage goes _____ the landfills.",opts:["at","in","into","to"],ans:2,ex:"goes into = đi vào trong"},
+  {q:"21. (Garbage) Many landfills do not have room _____ all the garbage.",opts:["to","for","from","in"],ans:1,ex:"room for = không gian cho"},
+  {q:"22. (Garbage) One _____ to the garbage problem is recycling.",opts:["talk","tell","answer","ask"],ans:2,ex:"answer to = giải pháp / câu trả lời cho"},
+  {q:"23. (Garbage) Half of all garbage can be _____ and used again.",opts:["reused","recycled","product","reduced"],ans:1,ex:"recycled = tái chế (phù hợp nhất với context)"},
+  {q:"24. (Garbage) Recycling helps _____ enough energy too.",opts:["save","saving","to save","saves"],ans:3,ex:"helps + V-s: saves (hoặc helps to save)"},
+  {q:"25. ĐỒNG NGHĨA: \"I am very busy today. I can't go to the cinema.\"",opts:["I'm busy today because I can't go.","I'm busy today so I can't go.","I'm busy today although I can't go.","I'm busy today, but I can't go."],ans:1,ex:"busy → can't go = kết quả → so"},
+  {q:"26. ĐỒNG NGHĨA: \"These boys are very naughty.\"",opts:["What naughty boys!","How naughty boys!","What are these naughty boys!","What do these boys look like?"],ans:0,ex:"What + (a/an) + adj + N: What naughty boys!"},
+  {q:"27. Từ GỢI Ý: What / time / you / go / gym / yesterday?",opts:["What time did you go to the gym yesterday?","What time do you go to the gym yesterday?","What time are you going to the gym yesterday?","What time you went to the gym yesterday?"],ans:0,ex:"Past tense question: What time did you + V?"},
+  {q:"28. Từ GỢI Ý: My / brother / favorite / sport / volleyball.",opts:["My brother favorite sport is volleyball.","My brother's favorite sport is volleyball.","My brother of favorite sport is volleyball.","My brother in favorite sport is volleyball."],ans:1,ex:"Possessive 's: My brother's favorite sport"},
+  {q:"29. (Sign: 🤫 PLEASE BE QUIET) What does it mean?",opts:["Be careful.","Be quiet.","Be calm.","Be happy."],ans:1,ex:"A quiet sign → Be quiet"},
+  {q:"30. (Sign: 🌿 KEEP OFF THE GRASS) What does the sign say?",opts:["You can walk on the grass.","The grass should be kept clean.","You shouldn't walk on the grass.","The grass is for sitting only."],ans:2,ex:"Keep off the grass = You shouldn't walk on it"},
+  {q:"31. (Television passage) Main idea?",opts:["Television is only for entertainment.","Television is useful for both education and entertainment.","Television is the best invention.","Television is better than books."],ans:1,ex:"Both educates AND entertains = main idea"},
+  {q:"32. CLOSEST – \"invention\" in Television passage.",opts:["A new discovery","A machine","A natural object","A person"],ans:0,ex:"invention ≈ a new discovery = sự phát minh"},
+  {q:"33. OPPOSITE – \"distant\" in Television passage.",opts:["Far","Large","Near","Small"],ans:2,ex:"distant ↔ near = xa ↔ gần"},
+  {q:"34. NOT TRUE – Television passage.",opts:["Television helps learn about distant places.","Television is used for education in some countries.","Television is popular because it appeals to the ear.","Television will remain popular for a long time."],ans:2,ex:"TV appeals to the EYE, not the ear!"},
+  {q:"35. Why do students in some countries learn through TV?",opts:["They don't like going to school.","They have transport or other problems.","Teachers don't want to teach.","Television is better than school."],ans:1,ex:"transport or other problems → cannot go to school"},
+  {q:"36. Why do people enjoy TV more than radio?",opts:["TV is louder.","TV appeals to the eye, making it easier to understand.","TV is cheaper.","Radio has no good programs."],ans:1,ex:"appeals to the eye → explains itself = easier to understand"},
+  {q:"37. (Edinburgh) \"A visit to Scotland begins in Edinburgh, (37) _____\"",opts:["after London, the second city for visitors","it stands high over the city","it is three hundred years old","the capital city of Scotland"],ans:3,ex:"Edinburgh được giới thiệu là thủ đô của Scotland"},
+  {q:"38. (Edinburgh) \"(38) _____ If you come by train, you see Edinburgh Castle.\"",opts:["After London, Edinburgh is second for visitors.","It stands high over the city.","It is three hundred years old.","The capital city of Scotland."],ans:0,ex:"Câu (38) giới thiệu tầm quan trọng của Edinburgh trước khi nói về lâu đài"},
+  {q:"39. (Edinburgh) \"(39) _____ Soldiers in kilts take visitors around.\"",opts:["After London, Edinburgh is the second city.","It stands high over the city.","It is three hundred years old.","The capital city of Scotland."],ans:1,ex:"Lâu đài đứng cao trên thành phố → It stands high over the city"},
+  {q:"40. (Edinburgh) \"(40) _____ Edinburgh is a hilly city but good to visit.\"",opts:["After London, Edinburgh is the second city.","It stands high over the city.","It is three hundred years old.","The capital city of Scotland."],ans:2,ex:"Edinburgh Castle is three hundred years old"},
+],
+// ─── ĐỀ 5 ───
+[
+  {q:"1. Chọn từ phát âm KHÁC: A. cr<u>ow</u>d  B. c<u>ow</u>  C. sn<u>ow</u>  D. sh<u>ow</u>er",opts:["crowd","cow","snow","shower"],ans:2,ex:"snow /əʊ/ – crowd/cow/shower /aʊ/"},
+  {q:"2. Chọn từ phát âm KHÁC: A. wea<u>th</u>er  B. ca<u>th</u>edral  C. <u>th</u>ink  D. <u>th</u>ank",opts:["weather","cathedral","think","thank"],ans:0,ex:"weather /ð/ – think/thank /θ/ – cathedral /ð/? Actually weather & cathedral = /ð/; think/thank = /θ/ → ODD ones are think/thank. weather = /ð/ same as cathedral"},
+  {q:"3. Trọng âm KHÁC: A. equipment  B. exercise  C. volleyball  D. usually",opts:["equipment","exercise","volleyball","usually"],ans:0,ex:"equipment nhấn âm 2; exercise/volleyball/usually nhấn âm 1"},
+  {q:"4. Trọng âm KHÁC: A. profit  B. comfort  C. apply  D. suggest",opts:["profit","comfort","apply","suggest"],ans:0,ex:"profit nhấn âm 1; comfort nhấn 1; apply/suggest nhấn âm 2 → profit ODD if grouped with apply/suggest"},
+  {q:"5. I have to go out, _____ I cannot watch television tonight.",opts:["but","so","although","or"],ans:1,ex:"Kết quả: have to go → can't watch = so"},
+  {q:"6. Shh! The baby is sleeping. _____ off your shoes.",opts:["take","to take","taking","not to take"],ans:0,ex:"Mệnh lệnh → take (V nguyên thể)"},
+  {q:"7. We often go swimming _____ Sunday morning.",opts:["in","at","for","on"],ans:3,ex:"on + ngày/thứ trong tuần"},
+  {q:"8. Jane has done her work, but I'm saving _____ until later.",opts:["hers","her","mine","my"],ans:2,ex:"mine = my work → đại từ SH đứng một mình"},
+  {q:"9. There is a famous egg-shaped _____ in London.",opts:["build","building","builder","built"],ans:1,ex:"building = danh từ (tòa nhà hình trứng = the Gherkin)"},
+  {q:"10. Roses are often considered to _____ love.",opts:["symbol","symbolize","symbolization","symbolic"],ans:1,ex:"considered to + V nguyên thể → symbolize"},
+  {q:"11. If he _____ much time, he will watch TV more.",opts:["have","has","had","having"],ans:1,ex:"IF + HTĐ: he → has"},
+  {q:"12. \"Is it going to rain? Look at the dark clouds!\" – \"_____\"",opts:["Excuse me.","I don't think so.","Yes, maybe.","I'm scared."],ans:2,ex:"\"Yes, maybe\" phù hợp nhất với ngữ cảnh"},
+  {q:"13. (Eco Tour) Join our _____ tour to explore stunning landscapes.",opts:["eco-friendly","eco-friend","eco-friendship","eco-friends"],ans:0,ex:"eco-friendly = thân thiện với môi trường"},
+  {q:"14. (Eco Tour) _____ daily life on the river.",opts:["See","Appreciate","Observe","Experience"],ans:3,ex:"Experience = trải nghiệm (active participation)"},
+  {q:"15. (Eco Tour) Learn about local people's _____ skills.",opts:["to weave","weaving","weave","wove"],ans:1,ex:"people's weaving skills = kỹ năng dệt (noun phrase)"},
+  {q:"16. (Eco Tour) Enjoy _____ traditional foods served by the host.",opts:["the","a","an","X (nothing)"],ans:3,ex:"No article before plural general nouns: enjoy traditional foods"},
+  {q:"17. Sắp xếp: (a) LA is the most exciting city. (b) Got Hollywood, Disneyland, beaches. (c) But in 1900 it was smaller. (d) Then film studios arrived.",opts:["a-b-c-d","a-c-d-b","a-d-c-b","a-d-b-c"],ans:1,ex:"a (giới thiệu), c (quá khứ), d (sự thay đổi), b (ngày nay)"},
+  {q:"18. Câu kết thúc hợp nhất cho đoạn LA?",opts:["Today it is part of LA, and Hollywood's Walk of Fame is the most famous place.","LA is the best city.","Theatres are more exciting than museums.","People prefer joining social media."],ans:0,ex:"Kết luận về Hollywood's fame ngày nay"},
+  {q:"19. (British parents) They are always _____ that their children spend too much time on TV.",opts:["complain","complaining","complains","complained"],ans:1,ex:"always complaining = liên tục than phiền (present continuous)"},
+  {q:"20. (TV survey) Young people spend time _____ TV.",opts:["to watch","watch","watching","watched"],ans:2,ex:"spend time + V-ing → watching"},
+  {q:"21. (TV survey) A _____ survey of people's free time activities.",opts:["recent","recently","late","lately"],ans:0,ex:"recent + noun (survey) = cuộc khảo sát gần đây"},
+  {q:"22. (TV survey) The survey _____ that young people spend about 23 hours a week.",opts:["show","to show","showing","shows"],ans:3,ex:"The survey (it) → shows (HTĐ, singular)"},
+  {q:"23. (TV survey) Young people spend 23 hours in _____ of the TV.",opts:["back","front","side","behind"],ans:1,ex:"in front of the TV set = trước TV"},
+  {q:"24. (TV survey) Over 3 hours _____.",opts:["a day","a week","a month","a year"],ans:0,ex:"23 hours/week ÷ 7 days ≈ 3+ hours a day"},
+  {q:"25. ĐỒNG NGHĨA: \"You should work hard, or you won't pass.\"",opts:["If you work hard, you will pass.","If you should work hard, you will pass.","If you worked hard, you will pass.","If you work hard, you pass."],ans:0,ex:"work hard OR fail → If work hard, WILL pass"},
+  {q:"26. ĐỒNG NGHĨA: \"I think it'll snow tomorrow. I will go skiing.\"",opts:["If it snows, I won't go skiing.","If it snows, I will go skiing.","If it won't snow, I will go skiing.","If it snows, I go skiing."],ans:1,ex:"If snow → will go skiing"},
+  {q:"27. Từ GỢI Ý: We / compete / a football team / Stars School / last week.",opts:["We competed in a football team in Stars School last week.","We compete a football team in Stars School last week.","We competed against a football team from Stars School last week.","We are competing a football team in Stars School last week."],ans:2,ex:"competed against = thi đấu với"},
+  {q:"28. Từ GỢI Ý: Sue and her friends / do / yoga / the gym / now.",opts:["Sue and her friends do yoga and go to the gym now.","Sue and her friends are doing yoga in the gym now.","Sue and her friends did yoga and went to the gym now.","Sue and her friends will do yoga and the gym now."],ans:1,ex:"now → HTTD: are doing yoga in the gym"},
+  {q:"29. (Sign: ▶️ EXIT) What does the sign mean?",opts:["Come in.","Exit.","Run out.","Turn right."],ans:1,ex:"EXIT = lối ra"},
+  {q:"30. (Sign: WET PAINT) What does it say?",opts:["The paint is dry and safe to touch.","The paint is still wet – do not touch.","You are encouraged to touch the paint.","The paint is not for public use."],ans:1,ex:"Wet paint = sơn còn ướt → do not touch"},
+  {q:"31. (Future house) Main idea?",opts:["The author wants to live in an apartment.","The author dreams of an eco-friendly house with modern technology.","The author prefers a noisy neighborhood.","The author wants a small house."],ans:1,ex:"eco-house + solar energy + smart appliances + robots = eco-friendly + modern tech"},
+  {q:"32. CLOSEST – \"monitor\" in future house passage.",opts:["Ignore","Control","Destroy","Create"],ans:1,ex:"monitor ≈ control = theo dõi, kiểm soát"},
+  {q:"33. OPPOSITE – \"clean\" in future house passage.",opts:["Dirty","Fresh","Bright","Smart"],ans:0,ex:"clean ↔ dirty = sạch ↔ bẩn/ô nhiễm"},
+  {q:"34. NOT TRUE – Future house passage.",opts:["The author wants to live near a river.","The author prefers living in an apartment with many neighbors.","The house will use solar energy.","The house will have robots to help with housework."],ans:1,ex:"The author does NOT like apartments with rude neighbors – she wants to live outside the city."},
+  {q:"35. How will the house be environmentally friendly?",opts:["By using solar energy.","By reducing trees in the garden.","By making noise at night.","By using coal and gas."],ans:0,ex:"Solar energy to heat water, feed lights, computers = eco-friendly"},
+  {q:"36. What will the robots do?",opts:["Build new rooms.","Clean the house, prepare meals, and take care of pets.","Plant more trees.","Help with office work."],ans:1,ex:"Clean every morning + prepare meals + feed dogs and cats"},
+  {q:"37. (San Francisco) \"Although there are many skyscrapers, (37) _____\"",opts:["houses in suburbs are in 19th century styles","Chinese and much more","You should visit Mission Dolores","You can find the best food from around the world"],ans:0,ex:"Tương phản với modern skyscrapers → old-style houses in suburbs"},
+  {q:"38. (San Francisco) \"(38) _____: Brazilian, Indian, Japanese, Korean...\"",opts:["houses in suburbs are in 19th century styles","Chinese and much more","You should visit Mission Dolores","You can find the best food from around the world"],ans:3,ex:"Câu giới thiệu danh sách ẩm thực từ khắp nơi → You can find best food"},
+  {q:"39. (San Francisco) \"...Korean, Mexican, Russian, Thai, (39) _____\"",opts:["houses in suburbs","Chinese and much more","You should visit Mission Dolores","You can find best food"],ans:1,ex:"Tiếp nối danh sách quốc tịch: Chinese and much more"},
+  {q:"40. (San Francisco) \"(40) _____\"",opts:["houses in suburbs","Chinese and much more","You should visit Mission Dolores, an old church.","You can find best food"],ans:2,ex:"Gợi ý thêm địa điểm → Mission Dolores, an old church"},
+]
+];
+
+var curExam=0;
+var ES={qs:[],cur:0,score:0,done:false};
+
+/* ── READING PASSAGES ── */
+var PASSAGES=[
+  {p1:['Câu 31–36: Đọc đoạn văn sau','A robot cannot think or do things alone. People use a computer to control it. Today, robots are becoming useful in our lives. They can help us to save a lot of time and work. A robot can do the same work for 24 hours, and yet, it does not complain or get tired. In the US, people use robots as security guards in some important places. These robots can listen for certain noises and send signals for help. In Japan, people use robots in factories to build cars. In the future, scientists will design many types of <b>intelligent</b> robots. However, some people fear that one day robots will be too <b>powerful</b>.'],
+   p2:['Câu 37–40: Điền câu thích hợp vào đoạn văn','(37) ______ . So long as you have shoes and a ball, you can play. You can play with 1 hoop or 2, but it is more fun to have a full court and several friends. Of course, you can have expensive shoes if you want, (38) ______ . Basketball is a game of 5-on-5. There are 5 different positions. Unlike some other sports, all players can play points, (39) ______ . Basketball has 4 quarters. For pro games, quarters are 15 minutes. (40) _____ .']},
+  {p1:['Câu 31–36: Đọc đoạn văn sau','Start by getting your dog to <b>fetch</b> a ball and bring it to you. If your dog cannot do that, you should stop now. Instead of taking the ball directly from the dog, hold a box at ground level and make the dog drop the ball into the box. Give the dog a treat every time she correctly drops the ball. All good dog tricks should be learned in small steps. Every time the dog brings the ball back, raise the box up off the ground a little more. Don\'t forget to <b>reward</b> the dog every time. Once the dog has learned to drop the ball in the container, try using a basketball hoop instead of a box. Keep the hoop low first, then gradually raise the height.'],
+   p2:['Câu 37–40: Điền câu thích hợp vào đoạn văn','Nowadays people are more aware that wildlife all over the world is in danger. Many species of animals are threatened and could easily become extinct if (37) ______ . There are many reasons for this. In some cases, animals are hunted for their fur or for other valuable parts of their bodies. (38) _____ . For many animals and birds, the problem is that their habitat – (39) _____ – is disappearing. Farmers use powerful chemicals to help grow better crops, but these chemicals pollute the environment and harm the wildlife. (40) _____ – human beings – will soon be the only ones left, unless we can solve this problem.']},
+  {p1:['Câu 31–36: Đọc đoạn văn sau','The Eiffel Tower is a very famous tower in Paris, France. It was named after the engineer who designed and built it, Alexandre Eiffel. The tower was built in 1889 when France decided to have a big fair. The tower was to be a special attraction. Eiffel designed the tower and built it using iron beams and bolts. When the structure first started to take shape, the people of France did not like it. They thought it looked like a giant skeleton. However, when the tower was finally completed and lighted up at night, the people quickly changed their minds. It was an <b>enchanting</b> sight. The Eiffel Tower is 300 meters high. For those who are <b>energetic</b>, they can use the steps to climb up. It is very windy at the top because it is only built of iron beams – there are no walls.'],
+   p2:['Câu 37–40: Điền câu thích hợp vào đoạn văn','There\'s a lot of good stuff on TV, (37) ______ . It\'s the easiest thing when I get home from work and I\'m too tired to go out. I watch quite a lot of documentaries and the news, (38) ______ . In Big Brother they get real people together in a house, and because the house is full of cameras you can watch how they behave. (39) ______ . (40) ______ .']},
+  {p1:['Câu 31–36: Đọc đoạn văn sau','Television enables us to see things in <b>distant</b> places. It is indeed one of the most wonderful things that man has ever invented. Television not only entertains people but also teaches people a variety of important things. Through this wonderful <b>invention</b> we learn about people and events thousands of miles away. Pictures taken in all parts of the world are also shown on television for entertainment as well as for instruction. In some countries television is used to teach pupils and students many useful lessons. Students who cannot go to school because of transport or other problems are taught at home through television. As television appeals to the eye instead of the ear, people enjoy watching more than listening to the radio. For all these reasons, television will continue to be popular for a long time.'],
+   p2:['Câu 37–40: Điền câu thích hợp vào đoạn văn','A visit to Scotland often begins in Edinburgh, (37) ______ . Edinburgh is an old city with many important and interesting buildings. (38) ______ . If you come to Edinburgh by train from the south, the first thing you see is Edinburgh Castle. (39) ______ . Soldiers in kilts take visitors around and tell them the castle\'s story. Edinburgh is a hilly city but it is a good city to visit on foot. After the castle, you can visit more of the Old Town. Go down the Royal Mile to Holyrood House, the Queen\'s home when she visits Edinburgh. (40) ______ .']},
+  {p1:['Câu 31–36: Đọc đoạn văn sau','My dream is to live in a big house surrounded by a big garden full of flowers and trees. I don\'t like to live in an apartment with rude neighbors making noise in the middle of the night. My future house will be located outside the city. It might be near a river. My house will have a smart appliance which will <b>monitor</b> the current weather forecast to keep the temperature inside the house comfortable. It will use solar energy to heat the water and feed lights and computers. My future house will be an eco-house that uses <b>clean</b> energy to save the environment. It will have a large garden for me to have as many pets as I wish for. Then there will be some robots in the house to help me with my housework.'],
+   p2:['Câu 37–40: Điền câu thích hợp vào đoạn văn','San Francisco, a very hilly city, is in the San Francisco Bay. Although there are many modern skyscrapers in the city center, (37) _____ . The celebration of the Chinese New Year in San Francisco\'s Chinatown is one thing you should not miss. (38) _____ : Brazilian, Indian, Japanese, Korean, Mexican, Russian, Thai, (39) ____ . Don\'t forget to visit a jazz club or an outdoor coffee shop to enjoy good coffee and fresh air. (40) _____ .']}
+];
+
+/* ── EXAM ENGINE ── */
+var curExam=0;
+var examAnswers=[];  // store user answers
+
+function selExam(idx,btn){
+  document.querySelectorAll('.exam-btn').forEach(function(b){b.classList.remove('active');});
+  btn.classList.add('active');
+  curExam=idx;
+  examAnswers=new Array(40).fill(-1);
+  var info=document.getElementById('exam-info');
+  info.innerHTML='<b>Đề '+(idx+1)+'</b>  ·  40 câu  ·  Đủ phần: Phát âm · Ngữ pháp · Đọc điền · Đồng nghĩa · Biển báo · Đọc hiểu · Điền câu<br><span style="color:var(--green);font-weight:700">Trả lời tất cả 40 câu rồi nhấn "Nộp bài" để xem điểm.</span>';
+  renderFullExam();
+}
+
+function renderFullExam(){
+  var qs=EXAMS[curExam];
+  var pas=PASSAGES[curExam];
+  var el=document.getElementById('exam-body');
+  var html='';
+  
+  // Section labels
+  var sectionLabels={
+    0:'🔊 Phát âm & Trọng âm',
+    4:'📐 Ngữ pháp & Từ vựng',
+    12:'📝 Đọc điền từ',
+    16:'🔄 Sắp xếp câu',
+    18:'📝 Đọc điền từ (tiếp)',
+    24:'✍️ Đồng nghĩa / Viết lại',
+    28:'🪧 Đọc biển báo',
+    30:'📖 Đọc hiểu 1',
+    36:'📋 Điền câu vào đoạn văn'
+  };
+  
+  for(var i=0;i<qs.length;i++){
+    var q=qs[i];
+    
+    // Section header
+    if(sectionLabels[i]){
+      html+='<div style="background:linear-gradient(135deg,var(--pri),var(--purple));color:#fff;border-radius:10px;padding:10px 16px;margin:16px 0 10px;font-weight:800;font-size:13px">'+sectionLabels[i]+'</div>';
+    }
+    
+    // Insert reading passages before Q31 and Q37 (index 30 and 36)
+    if(i===30 && pas && pas.p1){
+      html+='<div style="background:#fffbeb;border:1.5px solid #fcd34d;border-radius:12px;padding:14px 16px;margin-bottom:12px">';
+      html+='<div style="font-weight:800;font-size:13px;color:#92400e;margin-bottom:8px">'+pas.p1[0]+'</div>';
+      html+='<div style="font-size:13px;line-height:1.85;color:#1a1a2e">'+pas.p1[1]+'</div></div>';
+    }
+    if(i===36 && pas && pas.p2){
+      html+='<div style="background:#f0fdf4;border:1.5px solid #86efac;border-radius:12px;padding:14px 16px;margin-bottom:12px">';
+      html+='<div style="font-weight:800;font-size:13px;color:#065f46;margin-bottom:8px">'+pas.p2[0]+'</div>';
+      html+='<div style="font-size:13px;line-height:1.85;color:#1a1a2e">'+pas.p2[1]+'</div></div>';
+    }
+    
+    // Question block
+    html+='<div class="eq-item" id="eq-'+i+'" style="margin-bottom:12px;padding:12px 14px;background:#fff;border-radius:10px;border:1.5px solid var(--border)">';
+    html+='<div style="font-size:13px;font-weight:700;margin-bottom:9px;line-height:1.7">'+q.q+'</div>';
+    html+='<div style="display:flex;flex-direction:column;gap:6px">';
+    for(var j=0;j<q.opts.length;j++){
+      html+='<label id="eq-lbl-'+i+'-'+j+'" style="display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--border);cursor:pointer;font-size:13px;font-weight:600;transition:all .12s;background:#fff" onclick="pickExFull('+i+','+j+')">';
+      html+='<input type="radio" name="eq-'+i+'" value="'+j+'" style="display:none">';
+      html+='<span id="eq-dot-'+i+'-'+j+'" style="width:18px;height:18px;border-radius:50%;border:2px solid #ccc;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px"></span>';
+      html+=String.fromCharCode(65+j)+'. '+q.opts[j]+'</label>';
+    }
+    html+='</div>';
+    html+='<div id="eq-fb-'+i+'" style="display:none;margin-top:7px;padding:7px 11px;border-radius:7px;font-size:12.5px;line-height:1.6"></div>';
+    html+='</div>';
+  }
+  
+  // Submit button
+  html+='<div style="text-align:center;margin-top:20px;padding-bottom:10px">';
+  html+='<button class="btn bp" style="font-size:15px;padding:12px 32px" onclick="submitExam()">📝 Nộp bài &amp; Xem điểm</button>';
+  html+='</div>';
+  
+  el.innerHTML=html;
+  document.getElementById('exam-result').style.display='none';
+}
+
+function pickExFull(qi,ch){
+  // Store answer
+  examAnswers[qi]=ch;
+  // Update radio button appearance
+  var qs=EXAMS[curExam];
+  for(var j=0;j<qs[qi].opts.length;j++){
+    var dot=document.getElementById('eq-dot-'+qi+'-'+j);
+    var lbl=document.getElementById('eq-lbl-'+qi+'-'+j);
+    if(j===ch){
+      dot.style.background='var(--pri)';
+      dot.style.borderColor='var(--pri)';
+      dot.textContent='✓';
+      dot.style.color='#fff';
+      lbl.style.borderColor='var(--pri)';
+      lbl.style.background='#eff3ff';
+    } else {
+      dot.style.background='';
+      dot.style.borderColor='#ccc';
+      dot.textContent='';
+      lbl.style.borderColor='var(--border)';
+      lbl.style.background='#fff';
+    }
+  }
+}
+
+function submitExam(){
+  var name=document.getElementById('student-name').value.trim()||'(Chưa nhập tên)';
+  var cls=document.getElementById('student-class').value.trim()||'';
+  var qs=EXAMS[curExam];
+  var total=qs.length;
+  
+  // Section score tracking: [start, end, label]
+  var sections=[
+    [0,3,'Phát âm & Trọng âm (4 câu)'],
+    [4,11,'Ngữ pháp & Từ vựng (8 câu)'],
+    [12,15,'Đọc điền từ (4 câu)'],
+    [16,17,'Sắp xếp câu (2 câu)'],
+    [18,23,'Đọc điền đoạn (6 câu)'],
+    [24,27,'Đồng nghĩa / Viết lại (4 câu)'],
+    [28,29,'Biển báo (2 câu)'],
+    [30,35,'Đọc hiểu (6 câu)'],
+    [36,39,'Điền câu vào đoạn văn (4 câu)']
+  ];
+  
+  var totalScore=0;
+  var sectionScores=[];
+  
+  // Show answers and calculate score
+  for(var i=0;i<total;i++){
+    var q=qs[i];
+    var chosen=examAnswers[i];
+    var correct=q.ans;
+    var correct_text=q.opts[correct];
+    
+    if(chosen===-1){
+      // Not answered
+      var item=document.getElementById('eq-'+i);
+      if(item) item.style.borderColor='#fcd34d';
+    } else {
+      var ok=(chosen===correct);
+      if(ok) totalScore++;
+      
+      // Color the chosen option
+      for(var j=0;j<q.opts.length;j++){
+        var lbl=document.getElementById('eq-lbl-'+i+'-'+j);
+        var dot=document.getElementById('eq-dot-'+i+'-'+j);
+        if(!lbl) continue;
+        if(j===correct){
+          lbl.style.borderColor='var(--green)';
+          lbl.style.background='#ecfdf5';
+          dot.style.background='var(--green)';
+          dot.style.borderColor='var(--green)';
+          dot.textContent='✓';
+          dot.style.color='#fff';
+        } else if(j===chosen && !ok){
+          lbl.style.borderColor='var(--red)';
+          lbl.style.background='#fff1f2';
+          dot.style.background='var(--red)';
+          dot.style.borderColor='var(--red)';
+          dot.textContent='✗';
+          dot.style.color='#fff';
+        }
+        if(lbl) lbl.style.cursor='default';
+        lbl.onclick=null;
+      }
+      
+      // Show explanation
+      var fb=document.getElementById('eq-fb-'+i);
+      if(fb){
+        fb.style.display='block';
+        fb.style.background=ok?'#ecfdf5':'#fff1f2';
+        fb.style.color=ok?'#065f46':'#9f1239';
+        fb.style.borderLeft='3px solid '+(ok?'var(--green)':'var(--red)');
+        fb.textContent=(ok?'✅ Đúng! ':'❌ Sai. Đáp án: '+String.fromCharCode(65+correct)+'. '+correct_text+'. ')+(q.ex||'');
+      }
+    }
+  }
+  
+  // Section scores
+  sections.forEach(function(sec){
+    var sc=0, tot=sec[1]-sec[0]+1;
+    for(var k=sec[0];k<=sec[1];k++){
+      if(examAnswers[k]!=-1 && examAnswers[k]===qs[k].ans) sc++;
+    }
+    sectionScores.push({label:sec[2], score:sc, total:tot});
+  });
+  
+  var pct=Math.round((totalScore/total)*100);
+  var grade=pct>=90?'10':pct>=85?'9':pct>=75?'8':pct>=65?'7':pct>=55?'6':pct>=45?'5':'Dưới 5';
+  var msg=pct>=90?'🏆 Xuất sắc!':pct>=75?'🌟 Tốt lắm!':pct>=55?'👍 Đạt!':'📚 Cần cố gắng thêm!';
+  var now=new Date().toLocaleString('vi-VN');
+  
+  // Build result HTML
+  var rhtml='<div class="result" style="border:3px solid var(--pri);margin-top:20px">';
+  rhtml+='<div style="font-size:13px;font-weight:800;color:var(--muted)">'+now+'</div>';
+  rhtml+='<div style="font-size:15px;font-weight:800;margin:4px 0">'+name+(cls?' – Lớp '+cls:'')+'  ·  Đề '+(curExam+1)+'</div>';
+  rhtml+='<div class="result-sc">'+totalScore+'/'+total+'</div>';
+  rhtml+='<div style="font-size:20px;margin:6px 0">'+msg+'</div>';
+  rhtml+='<div style="font-size:13px;color:var(--muted);margin-bottom:12px">'+pct+'%  ·  Điểm ước tính: <b style="color:var(--pri)">'+grade+'</b></div>';
+  
+  // Section breakdown table
+  rhtml+='<div style="text-align:left;margin-bottom:14px">';
+  rhtml+='<div style="font-size:13px;font-weight:800;margin-bottom:8px;color:var(--pri)">📊 Điểm từng phần</div>';
+  rhtml+='<table style="width:100%;border-collapse:collapse;font-size:12.5px">';
+  rhtml+='<tr style="background:var(--pri);color:#fff"><th style="padding:6px 10px;text-align:left;border-radius:6px 0 0 0">Phần</th><th style="padding:6px 10px;text-align:center">Đúng</th><th style="padding:6px 10px;text-align:center;border-radius:0 6px 0 0">%</th></tr>';
+  sectionScores.forEach(function(s,i){
+    var sp=Math.round((s.score/s.total)*100);
+    var bg=i%2===0?'#f8faff':'#fff';
+    var color=sp>=70?'var(--green)':sp>=50?'var(--orange)':'var(--red)';
+    rhtml+='<tr style="background:'+bg+'"><td style="padding:6px 10px;border-bottom:1px solid var(--border)">'+s.label+'</td>';
+    rhtml+='<td style="padding:6px 10px;text-align:center;border-bottom:1px solid var(--border);font-weight:700">'+s.score+'/'+s.total+'</td>';
+    rhtml+='<td style="padding:6px 10px;text-align:center;border-bottom:1px solid var(--border);font-weight:800;color:'+color+'">'+sp+'%</td></tr>';
+  });
+  rhtml+='</table></div>';
+  
+  // Google Sheets export button
+  rhtml+='<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">';
+  rhtml+='<button class="btn bp" onclick="exportToSheets('+curExam+',\''+name.replace(/'/g,"\\'")+'\',\''+cls+'\','+totalScore+','+pct+','+JSON.stringify(sectionScores).replace(/'/g,"\\'")+')">📊 Gửi lên Google Sheets</button>';
+  rhtml+='<button class="btn bo" onclick="selExam('+curExam+',document.querySelectorAll(\'.exam-btn\')['+curExam+'])">🔄 Làm lại</button>';
+  rhtml+='</div>';
+  rhtml+='</div>';
+  
+  var resultEl=document.getElementById('exam-result');
+  resultEl.innerHTML=rhtml;
+  resultEl.style.display='block';
+  resultEl.scrollIntoView({behavior:'smooth'});
+}
+
+/* ── GOOGLE SHEETS EXPORT ── */
+function exportToSheets(examIdx, name, cls, score, pct, sectionScores){
+  // Build data row
+  var now=new Date().toLocaleString('vi-VN');
+  var grade=pct>=90?'10':pct>=85?'9':pct>=75?'8':pct>=65?'7':pct>=55?'6':pct>=45?'5':'Dưới 5';
+  
+  var row=[now, name, cls, 'Đề '+(examIdx+1), score, 40, pct+'%', grade];
+  sectionScores.forEach(function(s){ row.push(s.score+'/'+s.total); });
+  
+  // Try to send to Google Sheets via APPS SCRIPT URL
+  var sheetUrl=localStorage.getItem('gs_url')||'';
+  if(!sheetUrl){
+    var url=prompt('Nhập URL Google Apps Script của bạn:\n(Xem hướng dẫn bên dưới để tạo script)','https://script.google.com/macros/s/...');
+    if(!url||!url.startsWith('https://script.google.com')) {
+      showSheetInfo(row);
+      return;
+    }
+    localStorage.setItem('gs_url', url);
+    sheetUrl=url;
+  }
+  
+  // Send data
+  var params=new URLSearchParams();
+  params.append('data', JSON.stringify(row));
+  
+  fetch(sheetUrl+'?'+params.toString())
+    .then(function(r){ return r.text(); })
+    .then(function(res){
+      if(res.includes('OK')||res.includes('success')){
+        alert('✅ Đã gửi điểm lên Google Sheets thành công!\n'+name+' – Đề '+(examIdx+1)+' – '+score+'/40 ('+pct+'%)');
+      } else {
+        showSheetInfo(row);
+      }
+    })
+    .catch(function(){
+      showSheetInfo(row);
+    });
+}
+
+function showSheetInfo(row){
+  var text=row.join('\t');
+  var msg='📋 Copy dữ liệu sau vào Google Sheets:\n\n'+text+'\n\n(Cột: Thời gian | Họ tên | Lớp | Đề | Điểm | Tổng | % | Loại | Từng phần...)';
+  
+  // Create modal
+  var modal=document.createElement('div');
+  modal.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:999;display:flex;align-items:center;justify-content:center;padding:16px';
+  modal.innerHTML='<div style="background:#fff;border-radius:16px;padding:24px;max-width:600px;width:100%;max-height:80vh;overflow-y:auto">'
+    +'<div style="font-family:Baloo 2,sans-serif;font-size:17px;font-weight:800;color:var(--pri);margin-bottom:12px">📊 Xuất điểm Google Sheets</div>'
+    +'<p style="font-size:13px;color:#555;margin-bottom:10px;line-height:1.7">Copy dòng dữ liệu dưới đây rồi paste vào Google Sheets:<br>Cột: Thời gian · Họ tên · Lớp · Đề · Điểm · Tổng · % · Loại điểm · Từng phần</p>'
+    +'<textarea style="width:100%;height:80px;font-size:12px;padding:8px;border:1.5px solid var(--border);border-radius:8px;resize:none;font-family:monospace">'+row.join('\t')+'</textarea>'
+    +'<div style="margin:12px 0;padding:10px 14px;background:#eff3ff;border-radius:8px;font-size:12.5px;color:var(--pri)">'
+    +'<b>📌 Cách dùng Google Sheets tự động:</b><br>'
+    +'1. Mở <a href="https://sheets.google.com" target="_blank">sheets.google.com</a> → Tạo sheet mới<br>'
+    +'2. Extensions → Apps Script → Paste đoạn code GAS (xem bên dưới)<br>'
+    +'3. Deploy → Web App → Anyone can access → Copy URL<br>'
+    +'4. Nhấn "Cài URL" và dán URL vào<br>'
+    +'</div>'
+    +'<details style="font-size:12px;color:#555"><summary style="cursor:pointer;font-weight:700;color:var(--pri)">📝 Code Google Apps Script (nhấn để xem)</summary>'
+    +'<pre style="background:#f8faff;padding:10px;border-radius:8px;overflow-x:auto;margin-top:8px;font-size:11px">function doGet(e){\n  var ss=SpreadsheetApp.getActiveSpreadsheet();\n  var sh=ss.getSheetByName(\'Diem\')||ss.insertSheet(\'Diem\');\n  if(sh.getLastRow()===0){\n    sh.appendRow([\'Thoi gian\',\'Ho ten\',\'Lop\',\'De\',\'Diem\',\'Tong\',\'Phan tram\',\'Loai\',\'Phat am\',\'Ngu phap\',\'Doc dien\',\'Sap xep\',\'Doc dien 2\',\'Dong nghia\',\'Bien bao\',\'Doc hieu\',\'Dien cau\']);\n  }\n  var data=JSON.parse(e.parameter.data);\n  sh.appendRow(data);\n  return ContentService.createTextOutput(\'OK\').setMimeType(ContentService.MimeType.TEXT);\n}</pre></details>'
+    +'<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">'
+    +'<button onclick="navigator.clipboard&&navigator.clipboard.writeText(\''+row.join('\\t').replace(/'/g,"\\'")+'\').then(function(){alert(\'✅ Đã copy!\');})" class="btn bp">📋 Copy dữ liệu</button>'
+    +'<button onclick="var u=prompt(\'URL Google Apps Script:\');if(u)localStorage.setItem(\'gs_url\',u);" class="btn bo">🔗 Cài URL Sheet</button>'
+    +'<button onclick="localStorage.removeItem(\'gs_url\')" class="btn" style="background:#f1f5f9;color:var(--muted);border:1.5px solid var(--border)">🗑 Xóa URL</button>'
+    +'<button onclick="this.closest(\'div[style*=fixed]\').remove()" class="btn bo">✕ Đóng</button>'
+    +'</div></div>';
+  document.body.appendChild(modal);
+}
+
+function restartExam(){
+  examAnswers=new Array(40).fill(-1);
+  renderFullExam();
+}
+
+
+// ── FLASHCARD ──
+var fcD={
+  tv:[
+    {w:"documentary",ph:"/ˌdɒk.jəˈmen.tər.i/",m:"phim tài liệu",ex:"a documentary on global warming"},
+    {w:"cartoon",ph:"/kɑːˈtuːn/",m:"phim hoạt hình",ex:"Cartoons are often for children."},
+    {w:"entertaining",ph:"/ˌen.təˈteɪ.nɪŋ/",m:"hấp dẫn, vui",ex:"an entertaining show"},
+    {w:"viewer",ph:"/ˈvjuː.ər/",m:"khán giả TV",ex:"TV viewers can join game shows."},
+    {w:"newsreader",ph:"/ˈnjuːzˌriː.dər/",m:"người đọc tin tức",ex:"a newsreader on VTV1"},
+    {w:"restrict",ph:"/rɪˈstrɪkt/",m:"hạn chế",ex:"Parents restrict TV time."},
+    {w:"discover",ph:"/dɪˈskʌv.ər/",m:"khám phá",ex:"discover new things"},
+    {w:"channel",ph:"/ˈtʃæn.əl/",m:"kênh truyền hình",ex:"Disney Channel"},
+    {w:"educational",ph:"/ˌedʒ.ʊˈkeɪ.ʃən.əl/",m:"giáo dục",ex:"educational programs"},
+    {w:"appeal to",ph:"/əˈpiːl/",m:"thu hút",ex:"TV appeals to the eye."}
+  ],
+  places:[
+    {w:"landmark",ph:"/ˈlænd.mɑːk/",m:"địa danh nổi tiếng",ex:"Big Ben is a famous landmark."},
+    {w:"continent",ph:"/ˈkɒn.tɪ.nənt/",m:"châu lục",ex:"7 continents in the world"},
+    {w:"symbol",ph:"/ˈsɪm.bəl/",m:"biểu tượng",ex:"a symbol of England"},
+    {w:"heritage",ph:"/ˈher.ɪ.tɪdʒ/",m:"di sản",ex:"UNESCO World Heritage"},
+    {w:"journey",ph:"/ˈdʒɜː.ni/",m:"hành trình",ex:"a long train journey"},
+    {w:"postcard",ph:"/ˈpəʊst.kɑːd/",m:"bưu thiếp",ex:"send postcards"},
+    {w:"peaceful",ph:"/ˈpiːs.fəl/",m:"yên bình",ex:"a peaceful city"},
+    {w:"popular",ph:"/ˈpɒp.jʊ.lər/",m:"phổ biến",ex:"the most popular spot"},
+    {w:"monument",ph:"/ˈmɒn.jʊ.mənt/",m:"đài kỷ niệm",ex:"a famous monument"},
+    {w:"lovely",ph:"/ˈlʌv.li/",m:"tuyệt vời",ex:"a lovely day"}
+  ],
+  future:[
+    {w:"skyscraper",ph:"/ˈskaɪˌskreɪ.pər/",m:"nhà chọc trời",ex:"tall skyscrapers"},
+    {w:"appliance",ph:"/əˈplaɪ.əns/",m:"thiết bị gia dụng",ex:"home appliances"},
+    {w:"houseboat",ph:"/ˈhaʊs.bəʊt/",m:"nhà thuyền",ex:"living on a houseboat"},
+    {w:"solar energy",ph:"/ˈsəʊlər/",m:"năng lượng mặt trời",ex:"use solar energy"},
+    {w:"automatic",ph:"/ˌɔː.təˈmæt.ɪk/",m:"tự động",ex:"automatic dishwasher"},
+    {w:"wireless",ph:"/ˈwaɪər.ləs/",m:"không dây",ex:"wireless TV"},
+    {w:"replace",ph:"/rɪˈpleɪs/",m:"thay thế",ex:"Robots will replace workers."},
+    {w:"hi-tech",ph:"/ˌhaɪˈtek/",m:"công nghệ cao",ex:"hi-tech robot"},
+    {w:"UFO",ph:"/ˌjuː.ef.ˈəʊ/",m:"vật thể bay không xác định",ex:"Unidentified Flying Object"},
+    {w:"comfortable",ph:"/ˈkʌmf.tə.bəl/",m:"thoải mái",ex:"a comfortable home"}
+  ],
+  env:[
+    {w:"reduce",ph:"/rɪˈdjuːs/",m:"giảm thiểu",ex:"reduce plastic use"},
+    {w:"reuse",ph:"/ˌriːˈjuːz/",m:"tái sử dụng",ex:"reuse shopping bags"},
+    {w:"recycle",ph:"/ˌriːˈsaɪ.kəl/",m:"tái chế",ex:"recycle cans"},
+    {w:"pollution",ph:"/pəˈluː.ʃən/",m:"ô nhiễm",ex:"air pollution"},
+    {w:"rubbish",ph:"/ˈrʌb.ɪʃ/",m:"rác thải",ex:"Don't throw rubbish."},
+    {w:"electricity",ph:"/ɪˌlek.ˈtrɪs.ɪ.ti/",m:"điện",ex:"save electricity"},
+    {w:"charity",ph:"/ˈtʃær.ɪ.ti/",m:"từ thiện",ex:"donate to charity"},
+    {w:"swap",ph:"/swɒp/",m:"trao đổi",ex:"swap old objects"},
+    {w:"polluted",ph:"/pəˈluː.tɪd/",m:"bị ô nhiễm",ex:"polluted water"},
+    {w:"reusable",ph:"/ˌriːˈjuː.zə.bəl/",m:"có thể dùng lại",ex:"reusable bags"}
+  ]
+};
+
+var fcIdx=0, fcUnit='tv', fcFlipped=false;
+function fcLoad(){
+  fcUnit=document.getElementById('fc-unit').value;
+  fcIdx=0; fcFlipped=false;
+  document.getElementById('fc').classList.remove('flip');
+  fcUpdate();
+}
+function fcUpdate(){
+  var d=fcD[fcUnit], it=d[fcIdx];
+  document.getElementById('fc-word').textContent=it.w;
+  document.getElementById('fc-ph').textContent=it.ph;
+  document.getElementById('fc-mean').textContent=it.m;
+  document.getElementById('fc-ex').textContent=it.ex;
+  document.getElementById('fc-cnt').textContent=(fcIdx+1)+'/'+d.length;
+  fcFlipped=false;
+  document.getElementById('fc').classList.remove('flip');
+}
+function fcFlip(){
+  fcFlipped=!fcFlipped;
+  document.getElementById('fc').classList.toggle('flip',fcFlipped);
+}
+function fcNext(){
+  fcIdx=(fcIdx+1)%fcD[fcUnit].length;
+  fcUpdate();
+}
+function fcPrev(){
+  fcIdx=(fcIdx-1+fcD[fcUnit].length)%fcD[fcUnit].length;
+  fcUpdate();
+}
+
+
+function buildFill(){
+  var html='';
+  fillD.forEach(function(q,i){
+    html+='<div style="margin-bottom:11px;padding:10px 13px;background:#f8faff;border-radius:9px;border:1.5px solid var(--border)">'+
+    '<div style="font-size:13px;font-weight:700;margin-bottom:7px">'+(i+1)+'. '+q.q+'</div>'+
+    '<input class="fi" id="fi'+i+'" placeholder="Điền vào..." style="width:100%">'+
+    '<div id="fif'+i+'" style="font-size:12px;margin-top:5px;display:none"></div></div>';
+  });
+  document.getElementById('fill-list').innerHTML=html;
+}
+function checkFill(){
+  fillD.forEach(function(q,i){
+    var inp=document.getElementById('fi'+i),fb=document.getElementById('fif'+i);
+    var val=inp.value.trim().toLowerCase();
+    var ans=q.a.toLowerCase().split('/').map(s=>s.trim());
+    var ok=ans.some(a=>val===a||val.replace(/\s+/g,' ')===a);
+    inp.className='fi '+(ok?'ok':'ng');
+    fb.style.display='block';fb.style.color=ok?'#065f46':'#9f1239';
+    fb.innerHTML=(ok?'✅ Đúng!':'❌ Đáp án: <b>'+q.a+'</b>')+' — '+q.h;
+  });
+}
+
+// ── MC LIST ──
+function buildMCListPage(){
+  var html='';
+  Qmc.forEach(function(q,i){
+    html+='<div style="margin-bottom:13px;padding:12px;background:#f8faff;border-radius:9px;border:1.5px solid var(--border)">'+
+    '<div class="qq" style="margin-bottom:9px">'+(i+1)+'. '+q.q+'</div>'+
+    '<div class="opts">'+q.opts.map((o,j)=>
+      '<button class="opt" id="mc-'+i+'-'+j+'" onclick="mcPick('+i+','+j+')">'+String.fromCharCode(65+j)+'. '+o+'</button>').join('')+'</div>'+
+    '<div class="qfb" id="mc-fb-'+i+'"></div></div>';
+  });
+  document.getElementById('mc-list').innerHTML=html;
+}
+function mcPick(qi,ch){
+  var q=Qmc[qi],ok=(ch===q.ans);
+  for(var j=0;j<q.opts.length;j++){var b=document.getElementById('mc-'+qi+'-'+j);b.disabled=true;if(j===q.ans)b.classList.add('ok');else if(j===ch&&!ok)b.classList.add('ng');}
+  var fb=document.getElementById('mc-fb-'+qi);
+  fb.textContent=(ok?'✅ Đúng! ':'❌ Sai. Đáp án: '+String.fromCharCode(65+q.ans)+'. ')+(q.ex||'');
+  fb.className='qfb show '+(ok?'ok':'ng');
+}
+
+// ── SYN/ANT LIST ──
+function buildSynList(containerId,data){
+  var html='';
+  data.forEach(function(q,i){
+    html+='<div style="margin-bottom:13px;padding:12px;background:#f8faff;border-radius:9px;border:1.5px solid var(--border)">'+
+    '<div class="qq" style="margin-bottom:9px">'+(i+1)+'. '+q.q+'</div>'+
+    '<div class="opts">'+q.opts.map((o,j)=>
+      '<button class="opt" id="'+containerId+'-'+i+'-'+j+'" onclick="synPick(\''+containerId+'\','+i+','+j+')">'+String.fromCharCode(65+j)+'. '+o+'</button>').join('')+'</div>'+
+    '<div class="qfb" id="'+containerId+'-fb-'+i+'"></div></div>';
+  });
+  document.getElementById(containerId+'-list').innerHTML=html;
+}
+function synPick(cid,qi,ch){
+  var data=cid==='syn'?Qsyn:cid==='ant'?Qant:Qsent;
+  var q=data[qi],ok=(ch===q.ans);
+  for(var j=0;j<q.opts.length;j++){var b=document.getElementById(cid+'-'+qi+'-'+j);b.disabled=true;if(j===q.ans)b.classList.add('ok');else if(j===ch&&!ok)b.classList.add('ng');}
+  var fb=document.getElementById(cid+'-fb-'+qi);
+  fb.textContent=(ok?'✅ Đúng! ':'❌ Sai. Đáp án: '+String.fromCharCode(65+q.ans)+'. ')+(q.ex||'');
+  fb.className='qfb show '+(ok?'ok':'ng');
+}
+
+// ── REWRITE ──
+function buildRw(){
+  var html='';
+  rwD.forEach(function(q,i){
+    html+='<div class="rw-item">'+
+    '<div class="rw-q">'+(i+1)+'. '+q.q+'</div>'+
+    '<div class="rw-c">Gợi ý: <b>'+q.c+'</b></div>'+
+    '<textarea class="rw-ta" id="rw'+i+'" placeholder="Viết câu trả lời..."></textarea>'+
+    '<button class="btn bo bsm" onclick="showRw('+i+')" style="margin-top:6px">👁 Đáp án</button>'+
+    '<div class="rw-fb" id="rwfb'+i+'"></div></div>';
+  });
+  document.getElementById('rw-list').innerHTML=html;
+}
+function showRw(i){var fb=document.getElementById('rwfb'+i);fb.className='rw-fb show';fb.innerHTML='✅ <b>'+rwD[i].a+'</b>';}
+function showAllRw(){rwD.forEach(function(_,i){showRw(i);});}
+
+// ── ERROR ──
+function buildErr(){
+  var html='';
+  errD.forEach(function(q,i){
+    html+='<div style="margin-bottom:11px;padding:12px;background:#fff1f2;border-radius:9px;border-left:4px solid var(--red)">'+
+    '<div style="font-size:13px;font-weight:700;margin-bottom:7px">'+(i+1)+'. '+q.q+'</div>'+
+    '<div style="display:flex;gap:7px;align-items:center;flex-wrap:wrap">'+
+    '<span style="font-size:12px;color:var(--muted)">Sửa:</span>'+
+    '<input class="fi" id="er'+i+'" placeholder="Nhập đáp án..." style="min-width:120px">'+
+    '<button class="btn bo bsm" onclick="chkErr('+i+')">Kiểm tra</button>'+
+    '<button class="btn bsm" style="background:#f1f5f9;color:var(--muted);border:1.5px solid var(--border)" onclick="showErrAns('+i+')">💡 Gợi ý</button>'+
+    '</div>'+
+    '<div id="erfb'+i+'" style="font-size:12px;margin-top:7px;display:none"></div></div>';
+  });
+  document.getElementById('err-list').innerHTML=html;
+}
+function chkErr(i){
+  var inp=document.getElementById('er'+i),fb=document.getElementById('erfb'+i);
+  var val=inp.value.trim().toLowerCase(),fix=errD[i].fix.toLowerCase();
+  var ok=val===fix||fix.includes(val)&&val.length>2;
+  inp.className='fi '+(ok?'ok':'ng');
+  fb.style.display='block';fb.style.color=ok?'#065f46':'#9f1239';
+  fb.innerHTML=(ok?'✅ Đúng!':'❌ Đáp án: <b>'+errD[i].fix+'</b>')+' — '+errD[i].ex;
+}
+function showErrAns(i){var fb=document.getElementById('erfb'+i);fb.style.display='block';fb.style.color='#9a3412';fb.innerHTML='💡 <b>'+errD[i].fix+'</b> — '+errD[i].ex;}
+
+// ── INIT ──
+window.onload=function(){
+  buildQuiz('qz-present',Qpresent,'Luyện tập: Thì hiện tại','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-future',Qfuture,'Luyện tập: Thì tương lai','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-modal',Qmodal,'Luyện tập: Modal verbs','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-pronoun',Qpronoun,'Luyện tập: Đại từ sở hữu','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-cond',Qcond,'Luyện tập: If-clause','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-conj',Qconj,'Luyện tập: Liên từ','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-ph1',Qph1,'Bài tập Phát âm','20 câu · Đạt: ≥14/20');
+  buildQuiz('qz-ph2',Qph2,'Luyện tập: Trọng âm','20 câu · Đạt: ≥14/20');
+  buildGloss('all');
+  buildFill();
+  buildMCListPage();
+  buildSynList('syn',Qsyn);
+  buildSynList('ant',Qant);
+  buildSynList('sent',Qsent);
+  buildRw();
+  buildErr();
+  // Init exam info
+  document.getElementById('exam-info').textContent='Đề 1  •  40 câu  •  Gồm: phát âm, ngữ pháp, đọc điền từ, đồng nghĩa, đọc hiểu';
+  ES={qs:EXAMS[0],cur:0,score:0,done:false};
+  renderExam();
+  fcUpdate();
+};
+</script>
+</body>
+</html>
